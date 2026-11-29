@@ -40,8 +40,8 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，当前为 S
 
 | 平台 | 版本 | 技术栈 | 系统要求 | 安装包 |
 | :--- | :--- | :--- | :--- | :--- |
-| macOS | **4.5.1** | Swift · SwiftUI | macOS 14.0 及以上 | [Lawlearn-4.5.1.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.1/Lawlearn-4.5.1.dmg) · 34 MB |
-| macOS Alpha（实验预览） | **4.5.0 Alpha** | Swift · SwiftUI | macOS 14.0 及以上 | [Lawlearn-Alpha-4.5.0.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.0/Lawlearn-Alpha-4.5.0.dmg) · 70 MB |
+| macOS | **4.5.3** | Swift · SwiftUI | macOS 14.0 及以上 | [Lawlearn-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.3/Lawlearn-4.5.3.dmg) · 34 MB |
+| macOS Alpha（实验预览） | **4.5.3 Alpha** | Swift · SwiftUI | macOS 14.0 及以上 | [Lawlearn-Alpha-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.3/Lawlearn-Alpha-4.5.3.dmg) · 73 MB |
 | Windows（已停更存档） | 2.0.1 | C# 12 · .NET 8 · WinUI 3 | Windows 10 1809（build 17763）及以上，64 位 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB |
 | Windows（Win7 存档，已停更） | 1.5.1 | Python · PySide2（Qt 5.15） | Windows 7 SP1 及以上（64 位） | [Lawlearn-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe) · 206 MB |
 | Windows Lite（已停更存档） | 1.5.1 | 同上 | 同上 | [Lawlearn-Lite-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1-Lite/Lawlearn-Lite-Setup-1.5.1.exe) · 136 MB |
@@ -102,7 +102,7 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，当前为 S
 
 **Windows 安装包均为历史存档，不再更新；** 日常使用请选择上表中的 macOS 正式版或 Android 当前版本。想体验实验功能再考虑 macOS Alpha。Windows 存档包按需要选一个即可，不要同时装：
 
-- **macOS Alpha 4.5.0（实验预览）**：内置本地模型运行时，GGUF 模型下载后可由内置运行时加载；包含法律实验室、模拟法庭、关联链图谱、历史版本对照等 Alpha 专属功能。可与正式版并排安装，功能与界面仍可能调整，不建议作为日常主力。
+- **macOS Alpha 4.5.3（实验预览）**内置本地模型运行时，并包含法律制度沙盒、模拟法庭案卷库、关联链图谱和历史版本对照。可与正式版并排安装。
 - **2.0.1 完整版（存档）**：C# / .NET 8 / WinUI 3 重写，自包含，目标机不需要预装 .NET、Python 或 Windows App Runtime；要求 Windows 10 1809 及以上、64 位。包含全部法律条文与司法解释，法条库按四卷组织——核心法（宪法、民法、商法、刑法）、附加法（行政、经济、知识产权、劳动社保、环境资源）、司法解释、国际法，合计 **107 部 / 9408 条**。
 - **Lite 版（1.5.1，存档）**：只包含民商法相关的法条，体积更小、启动更快，适合日常查民商事条文，也兼容 Windows 7 SP1。收录民法 / 商法 / 知识产权 **14 部 / 3266 条**，以及对应的司法解释 **35 部 / 1564 条**。
 
@@ -268,6 +268,8 @@ Windows 端 4.0.0 原计划更换技术栈（PySide6 + Python 3.13），现有�
 
 | 文件 | SHA-256 |
 | :--- | :--- |
+| `Lawlearn-4.5.3.dmg` | `82bf2d2a753169e438f031a88f8913673efbaf13263ddc677ebe1d788a63b6e9` |
+| `Lawlearn-Alpha-4.5.3.dmg` | `24e21dc7963f0a1385d481f6b4b079389526e5d45c3299bfb38afc2aba53f063` |
 | `Lawlearn-4.5.1.dmg` | `18d154bf0f99753496fcd71c40703b820aee9123a765c491edbb4f72d87a5b82` |
 | `Lawlearn-4.4.0.dmg` | `eb17c15ad759d92b61af023ac180ada07b836c9c3beeb93ae9de926cc0802a97` |
 | `Lawlearn-Alpha-4.5.0.dmg` | `9954465fd9280ba0ee2eec71fd8cb9312aeffeb9fdbbbdd2c8d9c08523d63cfb` |
@@ -302,9 +304,9 @@ Windows 端 4.0.0 原计划更换技术栈（PySide6 + Python 3.13），现有�
 
 每个版本的改动记录写在对应 Release 的说明里，点进 [Releases](../../releases) 即可查看。
 
-macOS **4.5.1** 是当前正式版本：主图标重做为扁平风格，去掉渐变、高光与立体感，天平立在展开的书脊上，圆角外白底改为透明，程序坞、dmg 与设置页图标同步更新。相较 4.4.0，六个原本要先装 Ollama 的模型改为下载即用。完整改动见 [macOS-v4.5.1](../../releases/tag/macOS-v4.5.1)。
+macOS **4.5.3** 修复云端回答串到其他窗口的问题，改进关键词检索与附加条号定位。更新与已知问题见 [macOS-v4.5.3](../../releases/tag/macOS-v4.5.3)。
 
-macOS Alpha **4.5.0** 是实验预览版：内置本地模型运行时，GGUF 模型下载后可由内置运行时加载；包含法律实验室、模拟法庭、关联链图谱与历史版本对照。预发布包见 [macOS-alpha-v4.5.0](../../releases/tag/macOS-alpha-v4.5.0)，不取代当前正式版 4.5.1。
+macOS Alpha **4.5.3** 增加模拟法庭案卷库、自动保存、离线材料导入及备份恢复。更新与已知问题见 [macOS-alpha-v4.5.3](../../releases/tag/macOS-alpha-v4.5.3)。
 
 Android **1.5.1** 为紧急图标修复版：发现部分图标存在显示问题，本版紧急更新并修正了相关图标（启动器图标统一为扁平蓝底、金色天平立于白色展开书本之上的设计）；功能与法条数据库无变化，签名证书与 1.5.0 一致，可直接覆盖升级，APK 约 35 MB。1.5.0 改为四卷数据库（核心法 14 部、附加法 23 部、国际法 10 部、司法解释 92 部），按 `data_version` 整卷替换升级，覆盖安装不再清空收藏、笔记与浏览记录。
 
