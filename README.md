@@ -1,150 +1,65 @@
 <div align="center">
 
-<img src="assets/lawlearn-ultimate-banner.png" alt="Lawlearn Ultimate" width="760">
-
 <img src="assets/icon.png" width="120" alt="法法典 Lawlearn 图标" />
 
 # 法法典 Lawlearn
 
-中文法律条文检索与智能解读工具
+离线查阅中文法律条文与司法解释，整理收藏和笔记。macOS 版还提供智能解释与案情分析。
 
-<sub>macOS 14+ &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; Windows 版本已停止更新，仅作历史存档</sub>
+<sub>Apple 芯片 Mac · macOS 14+ &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; Windows 历史存档</sub>
 
-**本仓库仅存放安装包，不包含源代码。**
-
-> [!WARNING]
-> **Windows 端开发停止声明（2026-11-15 15:02 CST）**
->
-> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1、Lite 与 4.0.0 Beta 测试包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 与 Android 端为准。
+安装包、发布说明与校验值均在本仓库。
 
 </div>
-
-![法法典 Lawlearn 主界面](assets/screenshot-main.png)
-
-### Windows 2.0 存档实机画面
-
-下面是已存档的 Windows 2.0 系列（WinUI 3，版本 2.0.1）在 Windows 11 上真实运行的截图：搜索「正当防卫」，中栏给出检索结果，右栏显示《民法典》第一百八十一条正文与关联司法解释，左栏是按大组折叠的法律库。
-
-![Lawlearn 2.0 Windows 实机画面](assets/screenshot-windows-2.0.png)
-
-## 版本演进
-
-<p align="center">
-  <img src="assets/version-evolution.png" alt="Lawlearn 版本演进：PySide6 → SwiftUI 4.0；Windows PySide2 → WinUI 3，Lite 版保留轻量路线" width="1000">
-</p>
-
-macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，当前为 SwiftUI 4.0；Windows 端历史上从 PySide2 分支走向 WinUI 3 标准版，Lite 版保留轻量路线，该路线自 2026-11-15 起停止更新；Android 端为 Kotlin 版本。
-
 
 ## 下载
 
 | 平台 | 版本 | 技术栈 | 系统要求 | 安装包 |
 | :--- | :--- | :--- | :--- | :--- |
-| macOS | **4.5.3** | Swift · SwiftUI | macOS 14.0 及以上 | [Lawlearn-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.3/Lawlearn-4.5.3.dmg) · 34 MB |
-| macOS Alpha | **4.5.3 Alpha** | Swift · SwiftUI | macOS 14.0 及以上 | [Lawlearn-Alpha-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.3/Lawlearn-Alpha-4.5.3.dmg) · 73 MB |
-| Windows（已停更存档） | 2.0.1 | C# 12 · .NET 8 · WinUI 3 | Windows 10 1809（build 17763）及以上，64 位 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB |
-| Windows（Win7 存档，已停更） | 1.5.1 | Python · PySide2（Qt 5.15） | Windows 7 SP1 及以上（64 位） | [Lawlearn-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe) · 206 MB |
-| Windows Lite（已停更存档） | 1.5.1 | 同上 | 同上 | [Lawlearn-Lite-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1-Lite/Lawlearn-Lite-Setup-1.5.1.exe) · 136 MB |
-| Android | **1.5.1** | Kotlin | Android 8.0 及以上 | [Lawlearn_v1.5.1_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.1/Lawlearn_v1.5.1_android.apk) · 35 MB |
+| macOS | **4.5.3** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.3/Lawlearn-4.5.3.dmg) · 34 MB |
+| macOS Alpha | **4.5.3 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.3/Lawlearn-Alpha-4.5.3.dmg) · 73 MB |
+| Android | **1.5.1** | Kotlin · Jetpack Compose | Android 8.0 及以上 | [Lawlearn_v1.5.1_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.1/Lawlearn_v1.5.1_android.apk) · 35 MB |
 
-> [!NOTE]
-> **Alpha 版**与普通版使用不同 Bundle ID，可以并排安装，各自保存用户数据。Alpha 内置本地模型运行时，并提供法律制度沙盒、模拟法庭、关联链图谱和历史版本对照。
+## 版本怎么选
 
-全部历史版本都在 [Releases](../../releases) 里，最早可以追溯到 1.2.3。旧版存档：
+- **macOS** 支持离线检索、司法解释关联、法律术语手册、收藏和笔记。联网配置第三方 API 后可使用智能解释和 Casus® 案情分析。
+- **macOS Alpha** 在上述功能之外提供本地模型、法条关联链、历史条文对照、法律制度沙盒和模拟法庭案卷库。两版可以并排安装，各自保存用户数据。
+- **Android** 支持离线查法条和司法解释，提供收藏分组、标签笔记、条文浏览记录和检索历史。应用内的 AI Ultimate 入口可体验升级流程演示。
 
-- macOS：[1.2.3](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v1.2.3/Lawlearn_v1.2.3_macOS.dmg)（Python · PySide6） · [2.6.0](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v2.6.0/Lawlearn-2.6.0.dmg)
-- Windows：[1.5.1](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v1.5.1)（最后一个兼容 Windows 7 的版本） · [1.2.6](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v1.2.6) · [1.2.5](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v1.2.5)
+![法法典 Lawlearn 主界面](assets/screenshot-main.png)
 
-> [!NOTE]
-> **Windows 7 / 8.1 兼容性说明**
->
-> 2.0 系列换用 WinUI 3 重写（存档版本 2.0.1），**要求 Windows 10 1809（build 17763）及以上、64 位**；
-> Windows 7 SP1、Windows 8.1 和 32 位系统无法运行，安装程序会直接拦下。
->
-> 仍在用这些系统请下载上表的 **1.5.1 完整版**（或 1.5.1 Lite）：
-> **1.5.1 是最后一个兼容 Windows 7 的版本**，功能已冻结、不再更新，仅作存档；
-> 它的 Python + PySide2 界面与 2.0.1 差别较大，但四卷法条库内容一致、Win7 SP1 及以上可正常运行。
->
-> 1.5.1 完整版与 2.0.1 共用 `%APPDATA%\lawlearn`，收藏、笔记、历史沿用同一套表结构，
-> 若曾在 Windows 7 上使用 1.5.1，换到 Windows 10 以上再装存档版 2.0.1 时无需迁移；Lite 版的数据单独放在
-> `%APPDATA%\lawlearn\db-lite`，与完整版互不干扰。
+[查看全部发布版本](../../releases) · [旧版 macOS 安装包 1.2.3](../../releases/tag/macOS-v1.2.3) · [旧版 macOS 安装包 2.6.0](../../releases/tag/macOS-v2.6.0)
 
-> [!IMPORTANT]
-> macOS 的 1.x / 2.x 与 Windows 各版本均属于存档，界面结构、功能范围与当前版本差别很大，未必适配新系统。日常使用请选择上表中的 macOS 或 Android 当前版本；Windows 7 用户见上方兼容性说明。
+## macOS · Aether 对话伙伴
 
-## macOS 专属 · Aether 四位对话伙伴
-
-> [!NOTE]
-> **这是 Mac 端独有的一个小彩蛋，不是各平台共有的功能。** 只有 macOS 版（3.14.0 及以上）才有；Windows 2.0.1 / 1.5.1 与 Android 版都没有，也不影响它们一致的法条检索与学习功能。
-
-在「设置 → 智能」里点一张卡片，按 ⌥⌘A 打开的对话小窗就会换成这位角色的形象和说话方式。没联网、没填密钥时也能聊——它会直接翻本地法条库，把相关条文列给你。
+在 macOS 的「设置 → 智能」中选择角色，按 ⌥⌘A 打开 Aether 对话小窗。内置对话支持离线检索本机法条。
 
 | <img src="assets/char-cecil.png" width="80"><br>**谢辞希** | <img src="assets/char-aetheria.png" width="80"><br>**伊诗雅** | <img src="assets/char-nox.png" width="80"><br>**罗亘斯** | <img src="assets/char-scheien.png" width="80"><br>**夏依恩** |
 | :---: | :---: | :---: | :---: |
 | 冷静可靠的赛博管家，理性、克制、护短，习惯称你一声「阁下」。 | 傲娇却靠谱的女仆，嘴上不饶人，关键时刻把你护得好好的。 | 住在电脑里的粉紫色小幽灵，软软糯糯、慢半拍，却一句话点到关键。 | 獬豸化形的大小姐，傲娇毒舌、讲究格式，遇上不公第一个替你出头。 |
 
-四位各有自己的说话习惯和小心思；夏依恩还有点自己的小忌讳——碰上了会被请出当前这段对话，新建一段就好。
-
-## 体验激活码
-
-以下激活码适用于 **macOS 版**，供体验 Ultimate（本地大模型）的完整功能。原 Pro 档位已取消，智能解释、Casus® 分析、推理强度、Aether 角色与全部图标现在**下载即用、永久免费**，不再需要 Pro 激活码。**不保证对将来的新版本永久有效**，如某天失效，以届时页面上的说明为准。
-
-| 版本 | 激活码 |
-| :--- | :--- |
-| Ultimate | `ULT6Q-Y7UM7-5FTSK-5QJSZ-GRFWT` |
-
-- Ultimate 码在「Lawlearn AI Ultimate」入口输入；标准版功能无需任何激活码。
-- 激活成功后绑定当前设备；把配置拷贝到另一台机器会失效，需要重新激活。
-- **已存档的 Windows 版没有版本分层**，安装后即可使用全部功能，不需要激活码。
-- **Android 版**的 AI 升级是演示流程，请使用应用内提示的演示码，上面两个码在安卓上无效。
-
-## 选哪个版本
-
-**Windows 安装包均为历史存档，不再更新；** 日常使用请选择上表中的 macOS 正式版或 Android 当前版本。想体验实验功能再考虑 macOS Alpha。Windows 存档包按需要选一个即可，不要同时装：
-
-- **macOS Alpha 4.5.3** 内置本地模型运行时，并包含法律制度沙盒、模拟法庭案卷库、关联链图谱和历史版本对照。可与正式版并排安装。
-- **2.0.1 完整版（存档）**：C# / .NET 8 / WinUI 3 重写，自包含，目标机不需要预装 .NET、Python 或 Windows App Runtime；要求 Windows 10 1809 及以上、64 位。包含全部法律条文与司法解释，法条库按四卷组织——核心法（宪法、民法、商法、刑法）、附加法（行政、经济、知识产权、劳动社保、环境资源）、司法解释、国际法，合计 **107 部 / 9408 条**。
-- **Lite 版（1.5.1，存档）**：只包含民商法相关的法条，体积更小、启动更快，适合日常查民商事条文，也兼容 Windows 7 SP1。收录民法 / 商法 / 知识产权 **14 部 / 3266 条**，以及对应的司法解释 **35 部 / 1564 条**。
-
-2.0.1 与 1.5.1 完整版的数据都放在 `%APPDATA%/lawlearn/db`，收藏、笔记、历史沿用同一套表结构，存档版之间无需迁移；Lite 版独立放在 `%APPDATA%/lawlearn/db-lite`，即使先后都装过也不会互相串数据。
-
-**存档版本地 AI 模型（1.5.1 起，2.0.1 同样支持）**：完整版安装包只带推理运行时，不含模型权重，在 AI 设置里按需下载（迷你 0.5B / 轻量 1.5B / 标准 3B / 增强 7B，0.5–4.4 GB，存本机用户目录）；不下载也能用云端 API。Lite 版不含推理运行时，只能使用云端 API。
+角色设定、插画和漫画见 [Lawlearn Art](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art)。
 
 ## 安装说明
 
 ### macOS
 
-1. 下载 `.dmg` 后双击打开，把 `Lawlearn` 拖进「应用程序」文件夹。
-2. 首次打开如果提示「无法验证开发者」，到「系统设置 → 隐私与安全性」里点「仍要打开」。
-3. 如果提示文件已损坏，在终端执行一次下面这行再打开：
-
-```bash
-xattr -dr com.apple.quarantine /Applications/Lawlearn.app
-```
-
-### Windows（历史存档）
-
-Windows 安装包已停止更新，以下仅为旧版安装说明。
-
-1. 运行 `.exe` 安装包，按中文向导完成安装。**2.0.1 要求 Windows 10 1809 及以上、64 位**；Windows 7 用户请改用 1.5.1（见上方兼容性说明）。
-2. 程序默认装在当前用户目录下（2.0.1 为 `%LOCALAPPDATA%\Programs\Lawlearn`），不需要管理员权限。
-3. SmartScreen 拦截时点「更多信息 → 仍要运行」。
-4. 2.0.1 重复安装会覆盖同版本；卸载走「设置 → 应用」或开始菜单卸载项，**不会删除** `%APPDATA%\lawlearn` 里的收藏、笔记、模型与设置。
+1. 确认使用 Apple 芯片 Mac，系统为 macOS 14 或更新版本。
+2. 打开下载的 DMG，将 `Lawlearn.app` 或 `Lawlearn Alpha.app` 拖入「应用程序」。
+3. 首次打开如提示无法验证开发者，可先用下方的 SHA-256 核对下载文件，再到「系统设置 → 隐私与安全性」选择「仍要打开」。
 
 ### Android
 
 1. 下载 `.apk` 后点击安装，需要在系统设置里允许「安装未知来源应用」。
-2. 覆盖升级时请使用同一个签名版本，否则需要先卸载旧版——卸载会清空本地的收藏、笔记与浏览记录。
+2. 使用相同签名的 APK 覆盖升级可保留本地记录。卸载应用会清除本机收藏、笔记和浏览记录。
 
 ## 使用说明（macOS 版）
 
-以下说明以 macOS 版为准，已存档的 Windows 版与当前 Android 版功能基本一致，界面略有不同。说明里的 ⌘ 是 Command 键，⇧ 是 Shift，⌥ 是 Option。
+⌘ 是 Command 键，⇧ 是 Shift，⌥ 是 Option。
 
 ### 收录了什么
 
-139 部法律和司法解释、共 10,153 条条文（其中司法解释 92 份、3,469 条），全部存在你的电脑里。**断网也能查条文**，不联网不登录就能完成日常检索和阅读。
-
-另有《法律术语速查手册》，收录 3,099 条法条概念与学理术语；每条给出中文释义、英文与日文译名，适合查概念、写作业和中英日对照。
+内置 47 部法律及相关法规文本、92 份司法解释，共 10,153 条条文。数据按核心法、附加法、国际法和司法解释分卷保存，可离线查阅。
 
 ### 界面怎么用
 
@@ -156,17 +71,16 @@ Windows 安装包已停止更新，以下仅为旧版安装说明。
 
 ### 怎么找条文
 
-搜索框什么都能输，软件会自己判断你想干什么：
+左栏用来找法律，中栏用来查该法的条文或在指定范围内检索。
 
-| 你输入的 | 会发生什么 |
-| :--- | :--- |
-| `586` 或 `第五百八十六条` | 直接跳到第 586 条 |
-| `定金`、`正当防卫` | 在所有条文里搜这个词 |
-| `帮信罪`、`醉驾` | 认识这些口语说法，自动换成正式术语再搜 |
-| `mfd`、`xzxkf` | 按拼音首字母找到对应法律 |
-| `xingzhengxuke` | 按全拼找到《行政许可法》 |
+| 输入位置 | 示例 | 结果 |
+| :--- | :--- | :--- |
+| 左栏 | `民法典`、`mfd`、`xingzhengxuke` | 按法名、拼音首字母或全拼查法律 |
+| 中栏 | `586`、`第五百八十六条` | 按条号查条文 |
+| 中栏 | `第一百三十三条之一`、`133之一` | 精确定位附加条号 |
+| 中栏 | `第三人`、`定金`、`帮信罪` | 按关键词检索，可用设置里的口语映射 |
 
-两个小提示：输入后稍停一下才出结果，这是正常的，软件在等你打完字；默认只搜最常用的几部法，想扩大范围到「设置 → 检索范围」里勾选。
+在中栏可切换「当前单法」和「指定范围」。通过「设置 → 检索范围」选择跨法检索的法律。
 
 ### 法律术语速查手册
 
@@ -179,30 +93,31 @@ Windows 安装包已停止更新，以下仅为旧版安装说明。
 | ⌘S | 收藏当前条文 |
 | ⌘N | 给当前条文写笔记 |
 | ⌘R | 随机看一条 |
-| ⌘E | 把当前结果导出成文件 |
+| ⌘E | 将当前检索结果导出为 Markdown |
 | ⌘, | 打开设置 |
 | ↑ ↓ 或 ⌘← ⌘→ | 上一条 / 下一条 |
 | ⇧⌘S | 打开收藏夹 |
 | ⇧⌘N | 打开笔记本 |
 | ⇧⌘L | 查看最近浏览 |
-| ⇧⌘X | 智能解释（选中文字或整条） |
+| ⌘J | 智能解释（选中文字或整条） |
 | ⇧⌘K | 案情分析 |
 | ⌥⌘A | 打开对话小窗 |
 | Esc / 回车 | 关闭解释窗口 |
 
-### 智能解释（免费）
+### 智能解释
 
-在条文里选中一段文字（什么都不选就是解释整条），按 ⇧⌘X，会弹出一个小窗口，用白话给你解释这段话什么意思——用法跟查词典一样。
+在条文中选中文字后按 ⌘J，可解释选中片段。直接按 ⌘J 可解释当前条文。
 
 - 回答的详细程度分五档，在设置里调，从「只解释字面」到「讲清楚构成要件和边界情况」。
 - 回答边生成边显示，随时可以点「停止」；关掉小窗也会立刻中断。
 - 完成后可以直接「复制」「导出」成文本，或者接着「追问」。
 - 同一条条文、同一个模型、同一档位，24 小时内再问会直接复用上次结果，不重复消耗。
-- 本机模型可用时优先用本地模型，不联网也能解释；没有本地模型时再走云端，需要联网并填入自己的 AI 服务密钥（支持七家服务商，填进去会自动识别）。
+- **普通版**在「设置 → 智能」填写第三方 API Key，应用会尝试识别服务商。
+- **Alpha** 在「设置 → 智能 → 云端 API」选择服务商并填写密钥。也可以在「本地大模型」下载模型，再用本机执行智能解释。
 
-### 案情分析（免费）
+### Casus® 案情分析
 
-按 ⇧⌘K，把案情描述或题目粘贴进去，软件会自动判断你贴的是哪一类：
+配置云端 API 后按 ⇧⌘K，把案情描述或题目粘贴进去。Casus® 会按输入类型组织分析：
 
 - **选择题**：按「答案 / 解析 / 考点 / 易错点」作答，法考风格。
 - **带倾向的提问**（比如「这样是不是就算正当防卫了？」）：按「结论 / 依据 / 理由 / 前提与风险」作答，会保留反例。
@@ -227,20 +142,53 @@ Windows 安装包已停止更新，以下仅为旧版安装说明。
 
 按 ⌘, 打开设置：三栏字号各自独立调，外观跟系统深浅色、左栏分组顺序可拖动、检索范围勾选、口语简称映射可自己增删、AI 密钥与本地模型配置、阅读行距与段距（带预览）。
 
+### Alpha 的阅读工具与模拟法庭
+
+- **关联链和历史版本**可从法条右栏打开，查看关联条文或对照已收录的历史文本。
+- **法律制度沙盒**可从「窗口」菜单打开，调整制度参数并保存实验方案。
+- **模拟法庭**可从「窗口 → 模拟法庭」打开。案情、材料、发言和草稿在本机自动保存。TXT、Markdown 和 CSV 可离线导入，PDF 和 DOCX 通过支持文档识别的云端服务导入。
+- **案卷管理和备份**在「模拟法庭 → 案卷 → 全部案卷」。案卷库支持按名称查找、排序和分文件夹整理。「备份」菜单可导出所选或全部案卷，再从备份恢复。庭审窗口还可导出 Markdown 供阅读和分享。
+
 ### 你的数据在哪
 
-- 收藏、笔记、浏览记录都只保存在你这台电脑上，**不上传到任何服务器**。
-- 卸载软件（把应用丢进废纸篓）不会丢收藏和笔记，它们在系统的「资源库 → Application Support → Lawlearn」文件夹里。
-- 想彻底清空重来：删掉上面那个文件夹就行，下次打开软件会自动重建。**删之前先导出备份**，删了就找不回来了。
+- 普通版数据在 `~/Library/Application Support/Lawlearn/`，Alpha 数据在 `~/Library/Application Support/Lawlearn Alpha/`。
+- 收藏、笔记、浏览记录和 Alpha 案卷保存在本机。调用云端智能功能时，所分析的内容会发送给已配置的服务商。
+- 移除应用程序后，这些数据仍保存在对应的应用支持目录中。
 
-### 几个已知的小限制
+### 数据更新与已知问题
 
 - 搜索主要按字匹配，「合理价格」搜不到「价格合理」这种换了语序的词。遇到搜不到的情况，换个词试试，或者在设置里自己加一条口语映射。
 - 当前版本的法条更新需要下载新版本安装包，软件不会自动更新条文；Windows 存档包不再提供新版安装包。
-- 条文内容以官方公布为准，软件内的检索和解读仅供学习参考，不构成法律意见。
+- 版本相关的已知问题见发布说明。[普通版 4.5.3](../../releases/tag/macOS-v4.5.3) · [Alpha 4.5.3](../../releases/tag/macOS-alpha-v4.5.3)
+
+## Windows 历史存档
+
+> [!WARNING]
+> **Windows 端开发停止声明（2026-11-15 15:02 CST）**
+>
+> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1、Lite 与 4.0.0 Beta 测试包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 与 Android 端为准。
+
+| 版本 | 下载 | 说明 |
+| :--- | :--- | :--- |
+| 2.0.1 完整版 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB | Windows 10 1809（build 17763）及以上，64 位 |
+| 1.5.1 完整版 | [Lawlearn-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe) · 206 MB | Windows 7 SP1 及以上（64 位） |
+| Lite 1.5.1 | [Lawlearn-Lite-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1-Lite/Lawlearn-Lite-Setup-1.5.1.exe) · 136 MB | 同上 |
+
+2.0.1 使用 WinUI 3。Windows 7 SP1 和 Windows 8.1 用户可选择 1.5.1 完整版或 Lite 版。打开对应的 EXE，按向导安装。完整版数据位于 `%APPDATA%\lawlearn`，Lite 版使用 `%APPDATA%\lawlearn\db-lite`。
+
+历史发布页还保留了 [Windows 1.2.6](../../releases/tag/Windows-v1.2.6) 与 [Windows 1.2.5](../../releases/tag/Windows-v1.2.5)。
 
 <details>
-<summary><strong>Windows 4.0.0 Beta（旧测试版 / 已取消，点开展开）</strong></summary>
+<summary>查看 Windows 2.0.1 实机画面</summary>
+
+下面是已存档的 Windows 2.0 系列（WinUI 3，版本 2.0.1）在 Windows 11 上真实运行的截图：搜索「正当防卫」，中栏给出检索结果，右栏显示《民法典》第一百八十一条正文与关联司法解释，左栏是按大组折叠的法律库。
+
+![Lawlearn 2.0 Windows 实机画面](assets/screenshot-windows-2.0.png)
+
+</details>
+
+<details>
+<summary>Windows 4.0.0 Beta 测试存档</summary>
 
 > 这是已取消的预览版，功能与界面未完成，可能不稳定。Windows 端停更后，该测试路线不再提供后续构建。
 
@@ -258,6 +206,14 @@ Windows 端 4.0.0 原计划更换技术栈（PySide6 + Python 3.13），现有�
 - Beta1 与 Beta2 并非同一份构建；这些测试包不再接收问题修复或后续更新。
 
 </details>
+
+## 版本演进
+
+<p align="center">
+  <img src="assets/version-evolution.png" alt="Lawlearn 版本演进：PySide6 → SwiftUI 4.0；Windows PySide2 → WinUI 3，Lite 版保留轻量路线" width="1000">
+</p>
+
+macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭代到 SwiftUI 4.0；Windows 端历史上从 PySide2 分支走向 WinUI 3 标准版，Lite 版保留轻量路线，该路线自 2026-11-15 起停止更新；Android 端使用 Kotlin 和 Jetpack Compose。
 
 ## 校验值
 
@@ -304,19 +260,17 @@ Windows 端 4.0.0 原计划更换技术栈（PySide6 + Python 3.13），现有�
 
 每个版本的改动记录写在对应 Release 的说明里，点进 [Releases](../../releases) 即可查看。
 
-macOS **4.5.3** 修复了稳定性，提升使用体验。发布说明见 [macOS-v4.5.3](../../releases/tag/macOS-v4.5.3)。
+macOS 普通版与 Alpha **4.5.3** 修复了稳定性，提升使用体验。[普通版发布说明](../../releases/tag/macOS-v4.5.3) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.5.3)
 
-macOS Alpha **4.5.3** 修复了稳定性，提升使用体验。发布说明见 [macOS-alpha-v4.5.3](../../releases/tag/macOS-alpha-v4.5.3)。
+Android **1.5.1** 修复启动器图标显示问题。四卷离线法条库自 1.5.0 起提供，支持覆盖升级和学习记录迁移。[Android 发布说明](../../releases/tag/Android-v1.5.1)
 
-Android **1.5.1** 为紧急图标修复版：发现部分图标存在显示问题，本版紧急更新并修正了相关图标（启动器图标统一为扁平蓝底、金色天平立于白色展开书本之上的设计）；功能与法条数据库无变化，签名证书与 1.5.0 一致，可直接覆盖升级，APK 约 35 MB。1.5.0 改为四卷数据库（核心法 14 部、附加法 23 部、国际法 10 部、司法解释 92 部），按 `data_version` 整卷替换升级，覆盖安装不再清空收藏、笔记与浏览记录。
-
-Windows **2.0.1** 为最终存档版本：收拢了首页「⋯」里的设置项、补齐字号快捷键并修复模型下载页按钮裁切，完整改动与 Windows 7 兼容性说明见 [Windows-v2.0.1](../../releases/tag/Windows-v2.0.1)；2.0.0 见 [Windows-v2.0.0](../../releases/tag/Windows-v2.0.0)。1.5.1 与 Lite 同样保持原样，不再更新。
+Windows **2.0.1** 为最终存档版本，调整了首页设置入口，补齐字号快捷键，并修复模型下载页按钮裁切。[2.0.1 发布说明](../../releases/tag/Windows-v2.0.1) · [2.0.0 发布说明](../../releases/tag/Windows-v2.0.0)
 
 ## 关于源代码
 
-本项目的源代码未公开，本仓库也不含任何源文件。
+本仓库提供安装包和用户说明。macOS 与 Android 应用源码由项目维护者在各自仓库维护。
 
-安装包内仅包含编译后的程序与法条数据，可以自由使用本软件，但不允许反编译、二次打包或剥离版权声明后分发。法条文本本身来自公开的法律法规，司法解释文本来自公开渠道。
+安装包包含编译后的程序、法条数据与运行资源。可以自由使用本软件，但不允许反编译、二次打包或剥离版权声明后分发。
 
 ## 问题反馈
 
