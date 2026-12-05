@@ -21,6 +21,7 @@
 | macOS | **4.5.4** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.5.4.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.4/Lawlearn-4.5.4.dmg) · 34 MB |
 | macOS Alpha | **4.5.4 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.5.4.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.4/Lawlearn-Alpha-4.5.4.dmg) · 73 MB |
 | Android | **1.5.2** 最终版 | Kotlin · Jetpack Compose | Android 8.0 及以上 · ARM64 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB |
+| Windows | **2.0.1** 历史存档 | C# · WinUI 3 | Windows 10 1809（build 17763）及以上，64 位 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB |
 
 ## 版本怎么选
 
