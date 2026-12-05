@@ -29,6 +29,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Android | **1.5.2** 最终版 | Kotlin · Jetpack Compose | Android 8.0 及以上 · ARM64 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB |
 | Windows | **2.0.1** 历史存档 | C# · WinUI 3 | Windows 10 1809（build 17763）及以上，64 位 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB |
+| Windows | **1.5.1** 完整版 | Python · PySide2 | Windows 7 SP1 及以上（64 位）<br>Windows 7 需 UCRT（KB2999226） | [Lawlearn-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe) · 206 MB |
 
 ## 版本怎么选
 
