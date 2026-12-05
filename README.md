@@ -18,7 +18,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | macOS | **4.5.3** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.3/Lawlearn-4.5.3.dmg) · 34 MB |
 | macOS Alpha | **4.5.3 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.3/Lawlearn-Alpha-4.5.3.dmg) · 73 MB |
-| Android | **1.5.1** | Kotlin · Jetpack Compose | Android 8.0 及以上 | [Lawlearn_v1.5.1_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.1/Lawlearn_v1.5.1_android.apk) · 35 MB |
+| Android | **1.5.2** | Kotlin · Jetpack Compose | Android 8.0 及以上 · ARM64 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB |
 
 ## 版本怎么选
 
@@ -247,6 +247,7 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭�
 | `Lawlearn-Lite-Setup-1.5.1.exe` | `bc4f5d90029a293fedb745b50dd2ee6f2900d256b93e266bce2f03fc34f6823d` |
 | `Lawlearn-Setup-1.2.6.exe` | `45fe683fd088ac9edd3ba1ed9f8b86d4fc0b8a1ff463265b73f3775124061dbc` |
 | `Lawlearn-Lite-Setup-1.2.6.exe` | `b04001b6ff022024df35ad9843e22d438e37cce7c37543f864340859f1c35a3c` |
+| `Lawlearn_v1.5.2_android.apk` | `41bd602cc9ee8c3f72b1256259c89cf788f5cd7b8957ac1dc566156929797271` |
 | `Lawlearn_v1.5.1_android.apk` | `b0892ba9e98a3df1b1680b8a7893e67d645dfca477423d3dfc25f5b21a678016` |
 | `Lawlearn_v1.5.0_android.apk` | `3190caecc21826c40a060caedde092f81c57f0c2c939571559560ec77b0a8788` |
 | `Lawlearn_v1.3.2_android.apk` | `e2a7993c2ac6c0cf43f8f6f6fd4fc9de9b1b4685228339453243ef7397cc11d0` |
@@ -262,7 +263,7 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭�
 
 macOS 普通版与 Alpha **4.5.3** 修复了稳定性，提升使用体验。[普通版发布说明](../../releases/tag/macOS-v4.5.3) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.5.3)
 
-Android **1.5.1** 修复启动器图标显示问题。四卷离线法条库自 1.5.0 起提供，支持覆盖升级和学习记录迁移。[Android 发布说明](../../releases/tag/Android-v1.5.1)
+Android **1.5.2** 更新四卷离线法条库，重做条文阅读界面。首页搜索可实时显示法律与条文，支持条号、关键词和常见简称。签名证书与 1.5.1 一致，可直接覆盖升级。[Android 发布说明](../../releases/tag/Android-v1.5.2)
 
 Windows **2.0.1** 为最终存档版本，调整了首页设置入口，补齐字号快捷键，并修复模型下载页按钮裁切。[2.0.1 发布说明](../../releases/tag/Windows-v2.0.1) · [2.0.0 发布说明](../../releases/tag/Windows-v2.0.0)
 
