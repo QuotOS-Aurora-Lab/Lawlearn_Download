@@ -6,7 +6,7 @@
 
 离线查阅中文法律条文与司法解释，整理收藏和笔记。macOS 版还提供智能解释与案情分析。
 
-<sub>Apple 芯片 Mac · macOS 14+ &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; Windows 历史存档</sub>
+<sub>Apple 芯片 Mac · macOS 14+ &nbsp;·&nbsp; Android 8.0+（最终版） &nbsp;·&nbsp; Windows 历史存档</sub>
 
 安装包、发布说明与校验值均在本仓库。
 
@@ -18,13 +18,13 @@
 | :--- | :--- | :--- | :--- | :--- |
 | macOS | **4.5.3** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.3/Lawlearn-4.5.3.dmg) · 34 MB |
 | macOS Alpha | **4.5.3 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.5.3.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.3/Lawlearn-Alpha-4.5.3.dmg) · 73 MB |
-| Android | **1.5.2** | Kotlin · Jetpack Compose | Android 8.0 及以上 · ARM64 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB |
+| Android | **1.5.2** 最终版 | Kotlin · Jetpack Compose | Android 8.0 及以上 · ARM64 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB |
 
 ## 版本怎么选
 
 - **macOS** 支持离线检索、司法解释关联、法律术语手册、收藏和笔记。联网配置第三方 API 后可使用智能解释和 Casus® 案情分析。
 - **macOS Alpha** 在上述功能之外提供本地模型、法条关联链、历史条文对照、法律制度沙盒和模拟法庭案卷库。两版可以并排安装，各自保存用户数据。
-- **Android** 支持离线查法条和司法解释，提供收藏分组、标签笔记、条文浏览记录和检索历史。应用内的 AI Ultimate 入口可体验升级流程演示。
+- **Android** 支持离线查法条和司法解释，提供收藏分组、标签笔记、条文浏览记录和检索历史。应用内的 AI Ultimate 入口可体验升级流程演示。1.5.2 为最终版本，此后不再更新。
 
 ![法法典 Lawlearn 主界面](assets/screenshot-main.png)
 
@@ -158,15 +158,30 @@
 ### 数据更新与已知问题
 
 - 搜索主要按字匹配，「合理价格」搜不到「价格合理」这种换了语序的词。遇到搜不到的情况，换个词试试，或者在设置里自己加一条口语映射。
-- 当前版本的法条更新需要下载新版本安装包，软件不会自动更新条文；Windows 存档包不再提供新版安装包。
+- 当前版本的法条更新需要下载新版本安装包，软件不会自动更新条文；Windows 存档包不再提供新版安装包，Android 也停在 1.5.2。
 - 版本相关的已知问题见发布说明。[普通版 4.5.3](../../releases/tag/macOS-v4.5.3) · [Alpha 4.5.3](../../releases/tag/macOS-alpha-v4.5.3)
+
+## Android 最终版
+
+> [!WARNING]
+> **Android 端停止更新声明（2026-12-05 CST）**
+>
+> 自本声明发布起，Lawlearn 放弃后续 Android 端开发：Android 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。**1.5.2 是最后一个正式版本**，安装包与校验值保留在本仓库的 `Android-v1.5.2` 发布页，源码仓库保持现状、不再提交新改动。后续的法条更新、功能迭代与问题修复只在 macOS 端提供，Android 端不再保证与后续法条库格式的兼容性。
+
+| 版本 | 下载 | 说明 |
+| :--- | :--- | :--- |
+| 1.5.2 最终版 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB | Android 8.0 及以上，ARM64 |
+
+1.5.2 更新四卷离线法条库、重做条文阅读界面，首页搜索可实时显示法律与条文，支持条号、关键词和常见简称。签名证书与 1.5.1 一致，从旧版覆盖升级可以保留本机收藏、笔记与浏览记录。
+
+继续使用 1.5.1 或更早版本也可以，只是法条库停在对应版本；升级到 1.5.2 之后，这个版本就是终点，后续法条更新不再下发到 Android。
 
 ## Windows 历史存档
 
 > [!WARNING]
 > **Windows 端开发停止声明（2026-11-15 15:02 CST）**
 >
-> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1、Lite 与 4.0.0 Beta 测试包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 与 Android 端为准。
+> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1、Lite 与 4.0.0 Beta 测试包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 端为准（Android 端已于 2026-12-05 停止更新，见上一节）。
 
 | 版本 | 下载 | 说明 |
 | :--- | :--- | :--- |
@@ -213,7 +228,7 @@ Windows 端 4.0.0 原计划更换技术栈（PySide6 + Python 3.13），现有�
   <img src="assets/version-evolution.png" alt="Lawlearn 版本演进：PySide6 → SwiftUI 4.0；Windows PySide2 → WinUI 3，Lite 版保留轻量路线" width="1000">
 </p>
 
-macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭代到 SwiftUI 4.0；Windows 端历史上从 PySide2 分支走向 WinUI 3 标准版，Lite 版保留轻量路线，该路线自 2026-11-15 起停止更新；Android 端使用 Kotlin 和 Jetpack Compose。
+macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭代到 SwiftUI 4.0；Windows 端历史上从 PySide2 分支走向 WinUI 3 标准版，Lite 版保留轻量路线，该路线自 2026-11-15 起停止更新；Android 端使用 Kotlin 和 Jetpack Compose，停在 1.5.2，自 2026-12-05 起停止更新。
 
 ## 校验值
 
@@ -263,19 +278,19 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭�
 
 macOS 普通版与 Alpha **4.5.3** 修复了稳定性，提升使用体验。[普通版发布说明](../../releases/tag/macOS-v4.5.3) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.5.3)
 
-Android **1.5.2** 更新四卷离线法条库，重做条文阅读界面。首页搜索可实时显示法律与条文，支持条号、关键词和常见简称。签名证书与 1.5.1 一致，可直接覆盖升级。[Android 发布说明](../../releases/tag/Android-v1.5.2)
+Android **1.5.2** 为最终版本，更新四卷离线法条库，重做条文阅读界面。首页搜索可实时显示法律与条文，支持条号、关键词和常见简称。签名证书与 1.5.1 一致，可直接覆盖升级。此后 Android 端不再更新。[Android 发布说明](../../releases/tag/Android-v1.5.2)
 
 Windows **2.0.1** 为最终存档版本，调整了首页设置入口，补齐字号快捷键，并修复模型下载页按钮裁切。[2.0.1 发布说明](../../releases/tag/Windows-v2.0.1) · [2.0.0 发布说明](../../releases/tag/Windows-v2.0.0)
 
 ## 关于源代码
 
-本仓库提供安装包和用户说明。macOS 与 Android 应用源码由项目维护者在各自仓库维护。
+本仓库提供安装包和用户说明。macOS 与 Android 应用源码由项目维护者在各自仓库维护；Android 源码仓库自 1.5.2 后不再更新。
 
 安装包包含编译后的程序、法条数据与运行资源。可以自由使用本软件，但不允许反编译、二次打包或剥离版权声明后分发。
 
 ## 问题反馈
 
-在 [Issues](../../issues) 里提交。以下反馈仅针对当前 macOS / Android 版本；Windows 存档包不再接收功能请求、缺陷修复或兼容性适配。
+在 [Issues](../../issues) 里提交。以下反馈仅针对当前 macOS 版本；Windows 存档包与 Android 1.5.2 不再接收功能请求、缺陷修复或兼容性适配。
 
 请说明：
 
