@@ -1,3 +1,5 @@
+**[前往 Lawlearn 下载页](https://lawlearn-christmas-download.thrivingring5.chatgpt.site/)**
+
 ![Lawlearn 限时活动：圣诞节主题](https://raw.githubusercontent.com/QuotOS-Aurora-Lab/Lawlearn_Art/931839d033c91a512c64616275888375054e0c1c/Assets/Brand/lawlearn-christmas-2026.png)
 
 <div align="center">
@@ -10,7 +12,7 @@
 
 <sub>Apple 芯片 Mac · macOS 14+ &nbsp;·&nbsp; Android 8.0+（最终版） &nbsp;·&nbsp; Windows 历史存档</sub>
 
-[下载安装](#下载)　·　[使用指南](#guide)　·　[历史存档](#archive)　·　[校验值](#checksums)
+[仓库内的安装包](#下载)　·　[使用指南](#guide)　·　[历史存档](#archive)　·　[校验值](#checksums)
 
 </div>
 
