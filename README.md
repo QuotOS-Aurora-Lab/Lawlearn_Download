@@ -1,4 +1,4 @@
-**[前往 Lawlearn 下载页](https://lawlearn-christmas-download.thrivingring5.chatgpt.site/)**
+**[前往 Lawlearn 下载页](https://quotos-aurora-lab.github.io/Lawlearn_Download/)**
 
 ![Lawlearn 限时活动：圣诞节主题](https://raw.githubusercontent.com/QuotOS-Aurora-Lab/Lawlearn_Art/931839d033c91a512c64616275888375054e0c1c/Assets/Brand/lawlearn-christmas-2026.png)
 
