@@ -19,7 +19,7 @@
 > [!TIP]
 > **🎄 圣诞节主题**
 >
-> macOS 普通版与 Alpha **4.5.4** 均可在「设置 → 外观 → 主题」选择「圣诞节」，随时切回「默认」。
+> macOS 普通版与 Alpha **4.5.5** 均可在「设置 → 外观 → 主题」选择「圣诞节」，随时切回「默认」。
 
 <a name="下载"></a>
 
@@ -29,8 +29,8 @@
 
 | 平台 | 版本 | 技术栈 | 系统要求 | 安装包 |
 | :--- | :--- | :--- | :--- | :--- |
-| macOS | **4.5.4** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.5.4.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.4/Lawlearn-4.5.4.dmg) · 34 MB |
-| macOS Alpha | **4.5.4 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.5.4.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.4/Lawlearn-Alpha-4.5.4.dmg) · 73 MB |
+| macOS | **4.5.5** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.5.5.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.5/Lawlearn-4.5.5.dmg) · 34 MB |
+| macOS Alpha | **4.5.5 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.5.5.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.5/Lawlearn-Alpha-4.5.5.dmg) · 73 MB |
 
 ### 已停更版本
 
@@ -184,7 +184,7 @@
 
 - 搜索主要按字匹配，「合理价格」搜不到「价格合理」这种换了语序的词。遇到搜不到的情况，换个词试试，或者在设置里自己加一条口语映射。
 - 当前版本的法条更新需要下载新版本安装包，软件不会自动更新条文；Windows 存档包不再提供新版安装包，Android 也停在 1.5.2。
-- 版本相关的已知问题见发布说明。[普通版 4.5.4](../../releases/tag/macOS-v4.5.4) · [Alpha 4.5.4](../../releases/tag/macOS-alpha-v4.5.4)
+- 版本相关的已知问题见发布说明。[普通版 4.5.5](../../releases/tag/macOS-v4.5.5) · [Alpha 4.5.5](../../releases/tag/macOS-alpha-v4.5.5)
 
 <a name="archive"></a>
 
@@ -271,6 +271,8 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭�
 
 | 文件 | SHA-256 |
 | :--- | :--- |
+| `Lawlearn-4.5.5.dmg` | `9d17d571f11ef89c3379124e7225dee25d0cd2b91ed8609b9c0d2cd1b612e3b2` |
+| `Lawlearn-Alpha-4.5.5.dmg` | `6707b94a686ec70ed53c3f55a6d1e016d30c88d9ecfa21dbe91e661fd23b8323` |
 | `Lawlearn-4.5.4.dmg` | `06950f6c02283c5d298e1c03f04e71b7769c2e70e7db257a753ececb46da8fb1` |
 | `Lawlearn-Alpha-4.5.4.dmg` | `60692afb533c23b9b3310774dfafaa57b8392ceba1a6d87233704476e8967917` |
 | `Lawlearn-4.5.3.dmg` | `82bf2d2a753169e438f031a88f8913673efbaf13263ddc677ebe1d788a63b6e9` |
@@ -310,7 +312,7 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭�
 
 每个版本的改动记录写在对应 Release 的说明里，点进 [Releases](../../releases) 即可查看。
 
-macOS 普通版与 Alpha **4.5.4** 上线圣诞节限时主题。在「设置 → 外观 → 主题」选择「圣诞节」。「关于」页现显示应用图标。[普通版发布说明](../../releases/tag/macOS-v4.5.4) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.5.4)
+macOS 普通版与 Alpha **4.5.5** 修复了部分已知问题，并提升本地数据读取与智能匹配速度、改进 iPad 端阅读与设置体验。[普通版发布说明](../../releases/tag/macOS-v4.5.5) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.5.5)
 
 Android **1.5.2** 为最终版本，更新四卷离线法条库，重做条文阅读界面。首页搜索可实时显示法律与条文，支持条号、关键词和常见简称。签名证书与 1.5.1 一致，可直接覆盖升级。此后 Android 端不再更新。[Android 发布说明](../../releases/tag/Android-v1.5.2)
 
