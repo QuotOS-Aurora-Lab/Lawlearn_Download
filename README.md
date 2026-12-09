@@ -210,7 +210,7 @@
 > [!WARNING]
 > **Windows 端开发停止声明（2026-11-15 15:02 CST）**
 >
-> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1、Lite 与 4.0.0 Beta 测试包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 端为准（Android 端已于 2026-12-05 停止更新，见上一节）。
+> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1 与 Lite 安装包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 端为准（Android 端已于 2026-12-05 停止更新，见上一节）。
 
 | 版本 | 下载 | 说明 |
 | :--- | :--- | :--- |
@@ -228,26 +228,6 @@
 下面是已存档的 Windows 2.0 系列（WinUI 3，版本 2.0.1）在 Windows 11 上真实运行的截图：搜索「正当防卫」，中栏给出检索结果，右栏显示《民法典》第一百八十一条正文与关联司法解释，左栏是按大组折叠的法律库。
 
 ![Lawlearn 2.0 Windows 实机画面](assets/screenshot-windows-2.0.png)
-
-</details>
-
-<details>
-<summary>Windows 4.0.0 Beta 测试存档</summary>
-
-> 这是已取消的预览版，功能与界面未完成，可能不稳定。Windows 端停更后，该测试路线不再提供后续构建。
-
-Windows 端 4.0.0 原计划更换技术栈（PySide6 + Python 3.13），现有三个测试包仅作历史存档：
-
-| 类型 | 说明 | 安装包 |
-| :--- | :--- | :--- |
-| Beta1 安装版 | 较早的测试构建 | [Lawlearn-Setup-4.0.0-Beta1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v4.0.0-Beta1/Lawlearn-Setup-4.0.0-Beta1.exe) · 42 MB |
-| Beta2 安装版 | 稍晚的测试构建 | [Lawlearn-Setup-4.0.0-Beta2.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v4.0.0-Beta2/Lawlearn-Setup-4.0.0-Beta2.exe) · 98 MB |
-| 免安装版 | 解压后直接运行，不写系统、不产生卸载项 | [Lawlearn-Portable-4.0.0-Beta.zip](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v4.0.0-Beta-Portable/Lawlearn-Portable-4.0.0-Beta.zip) · 53 MB |
-
-- 免安装版解压后运行 `Lawlearn/Lawlearn.exe`，可以把整个文件夹放在 U 盘里带走。
-- Beta 版与 2.0.1（或 1.5.1）可以同时安装，但请装在不同的目录下，避免数据文件互相覆盖。
-- **4.0.0 Beta 不提供源代码。** 本节之外为已发布的正式版本存档。
-- Beta1 与 Beta2 并非同一份构建；这些测试包不再接收问题修复或后续更新。
 
 </details>
 
@@ -302,9 +282,6 @@ macOS 端从 PySide6 原型起步，依次走过 SwiftUI 2.0、3.0，之后迭�
 | `Lawlearn_v1.5.1_android.apk` | `b0892ba9e98a3df1b1680b8a7893e67d645dfca477423d3dfc25f5b21a678016` |
 | `Lawlearn_v1.5.0_android.apk` | `3190caecc21826c40a060caedde092f81c57f0c2c939571559560ec77b0a8788` |
 | `Lawlearn_v1.3.2_android.apk` | `e2a7993c2ac6c0cf43f8f6f6fd4fc9de9b1b4685228339453243ef7397cc11d0` |
-| `Lawlearn-Setup-4.0.0-Beta1.exe` | `97b4690b4c86d50550d7a83d79e024a75bb3bfb912a590d1291a23586047d299` |
-| `Lawlearn-Setup-4.0.0-Beta2.exe` | `d62188e7f3ac111917cf2c69b61076bf33b921d3013cc374b76ee401623573e0` |
-| `Lawlearn-Portable-4.0.0-Beta.zip` | `9f574fd4701f7050bf53ba257314eb84f0ede5566bdeb0ddccf6ee39dec9cce5` |
 
 </details>
 
