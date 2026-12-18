@@ -17,9 +17,9 @@
 </div>
 
 > [!TIP]
-> **macOS 4.5.6 已发布**
+> **macOS 4.6.0 已发布**
 >
-> 改进中栏法条选中态，修复重启后列表定位问题，并提升打包稳定性。普通版与 Alpha 均可在「设置 → 外观 → 主题」切换圣诞节主题。
+> 搜索优先显示标题完整命中的条文，三栏阅读常用操作集中到顶部工具栏。Alpha 新增历史版本时间轴和制度推演预设案例。
 
 <a name="下载"></a>
 
@@ -29,8 +29,8 @@
 
 | 平台 | 版本 | 技术栈 | 系统要求 | 安装包 |
 | :--- | :--- | :--- | :--- | :--- |
-| macOS | **4.5.6** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.5.6.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.5.6/Lawlearn-4.5.6.dmg) · 35 MB |
-| macOS Alpha | **4.5.6 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.5.6.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.5.6/Lawlearn-Alpha-4.5.6.dmg) · 73 MB |
+| macOS | **4.6.0** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.6.0.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.6.0/Lawlearn-4.6.0.dmg) · 35 MB |
+| macOS Alpha | **4.6.0 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.6.0.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.6.0/Lawlearn-Alpha-4.6.0.dmg) · 73 MB |
 
 ### 版本怎么选
 
@@ -102,6 +102,8 @@
 
 | 文件 | SHA-256 |
 | :--- | :--- |
+| `Lawlearn-4.6.0.dmg` | `885bfeb9c94b5c4616cfb493549897390c9d0356521e36a85837cac850f003de` |
+| `Lawlearn-Alpha-4.6.0.dmg` | `36b007300decaa6bef167a06dc4531ff0fc299068614a520fcc25779178ceb7b` |
 | `Lawlearn-4.5.6.dmg` | `5cb263e8a93de16bd54257e2015254d36f67de43b7fea8f90037e8df7bb80315` |
 | `Lawlearn-Alpha-4.5.6.dmg` | `55eb07837bd4e942592b3ec3a090a0f72f3e08262459da211585b37d4172983d` |
 | `Lawlearn-4.5.5.dmg` | `9d17d571f11ef89c3379124e7225dee25d0cd2b91ed8609b9c0d2cd1b612e3b2` |
@@ -142,7 +144,7 @@
 
 每个版本的改动记录写在对应 Release 的说明里，点进 [Releases](../../releases) 即可查看。
 
-macOS 普通版与 Alpha **4.5.6** 改进中栏法条选中态，修复重启后列表定位问题，并提升打包稳定性。[普通版发布说明](../../releases/tag/macOS-v4.5.6) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.5.6)
+macOS 普通版与 Alpha **4.6.0** 搜索优先显示标题完整命中的条文，三栏阅读常用操作集中到顶部工具栏。Alpha 新增历史版本时间轴和制度推演预设案例。[普通版发布说明](../../releases/tag/macOS-v4.6.0) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.6.0)
 
 Android 1.5.2 与 Windows 2.0.1 已停止更新，历史说明保留在 [Releases](../../releases)。
 
