@@ -17,9 +17,9 @@
 </div>
 
 > [!TIP]
-> **macOS 4.6.0 已发布**
+> **macOS 4.6.2 已发布**
 >
-> 搜索优先显示标题完整命中的条文，三栏阅读常用操作集中到顶部工具栏。Alpha 新增历史版本时间轴和制度推演预设案例。
+> 检索可以按法律效力筛选，跨法结果显示出处和命中上下文。阅读页支持键盘导航和独立对照窗口，窄栏下的搜索选项会自动换行。
 
 <a name="下载"></a>
 
@@ -29,8 +29,8 @@
 
 | 平台 | 版本 | 技术栈 | 系统要求 | 安装包 |
 | :--- | :--- | :--- | :--- | :--- |
-| macOS | **4.6.0** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.6.0.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.6.0/Lawlearn-4.6.0.dmg) · 35 MB |
-| macOS Alpha | **4.6.0 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.6.0.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.6.0/Lawlearn-Alpha-4.6.0.dmg) · 73 MB |
+| macOS | **4.6.2** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.6.2.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.6.2/Lawlearn-4.6.2.dmg) · 76 MB |
+| macOS Alpha | **4.6.2 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.6.2.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.6.2/Lawlearn-Alpha-4.6.2.dmg) · 114 MB |
 
 ### 版本怎么选
 
@@ -102,6 +102,8 @@
 
 | 文件 | SHA-256 |
 | :--- | :--- |
+| `Lawlearn-4.6.2.dmg` | `f2fd4685b1809c57d0f27b172511024f65e797d461c8e8fdd9a9a6853ec56303` |
+| `Lawlearn-Alpha-4.6.2.dmg` | `68d570a8870ca39db00afa505445edd022ff0a4026b1d904b88e9da30c9fea06` |
 | `Lawlearn-4.6.0.dmg` | `885bfeb9c94b5c4616cfb493549897390c9d0356521e36a85837cac850f003de` |
 | `Lawlearn-Alpha-4.6.0.dmg` | `36b007300decaa6bef167a06dc4531ff0fc299068614a520fcc25779178ceb7b` |
 | `Lawlearn-4.5.6.dmg` | `5cb263e8a93de16bd54257e2015254d36f67de43b7fea8f90037e8df7bb80315` |
