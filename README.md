@@ -1,107 +1,84 @@
-**[前往 Lawlearn 下载页](https://quotos-aurora-lab.github.io/Lawlearn_Download/)**
+<p align="center">
+  <img src="docs/assets/icon.png" width="72" alt="">
+</p>
 
-![Lawlearn 限时活动：圣诞节主题](https://raw.githubusercontent.com/QuotOS-Aurora-Lab/Lawlearn_Art/931839d033c91a512c64616275888375054e0c1c/Assets/Brand/lawlearn-christmas-2026.png)
+<h1 align="center">Lawlearn 5.0.0</h1>
 
-<div align="center">
+<p align="center">离线查阅中文法律和司法解释，把不同法律的条文按争点整理成研究稿。</p>
 
-<img src="assets/icon.png" width="64" alt="法法典 Lawlearn 图标" />
+<p align="center">
+  <a href="https://quotos-aurora-lab.github.io/Lawlearn_Download/"><strong>前往下载页</strong></a>　·　<a href="#install">安装与升级</a>　·　<a href="#checksums">校验值</a>　·　<a href="#archive">历史存档</a>
+</p>
 
-# 法法典 Lawlearn
+<a id="下载"></a>
 
-离线查阅中文法律条文与司法解释，整理收藏和笔记。macOS 版还提供智能解释与案情分析。
+## 下载 macOS 版
 
-<sub>Apple 芯片 Mac · macOS 14+ &nbsp;·&nbsp; Android 8.0+（最终版） &nbsp;·&nbsp; Windows 历史存档</sub>
+两版都适用于 **Apple 芯片 Mac，macOS 14 或更高版本**。可并排安装，收藏、笔记和专题分别保存在本机。
 
-[仓库内的安装包](#下载)　·　[安装](#install)　·　[历史存档](#archive)　·　[校验值](#checksums)
+| 5.0.0 版本 | 适合的工作 | 下载 |
+| --- | --- | --- |
+| [Lawlearn 普通版](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v5.0.0) | 离线查法、对照阅读、做笔记、复制引注、整理专题 | [普通版 DMG](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v5.0.0/Lawlearn-5.0.0.dmg) · 78.7 MiB |
+| [Lawlearn Praxis 满血版](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-praxis-v5.0.0) | 包含普通版功能，另有本机语音查法、历史条文对照、Eaue 材料追问、本地模型与模拟法庭 | [Praxis DMG](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-praxis-v5.0.0/Lawlearn_Praxis-5.0.0.dmg) · 484.3 MiB |
 
-</div>
+## 再见，老朋友。你好，Eaue。
 
-> [!TIP]
-> **macOS 4.6.2 已发布**
->
-> 检索可以按法律效力筛选，跨法结果显示出处和命中上下文。阅读页支持键盘导航和独立对照窗口，窄栏下的搜索选项会自动换行。
+<p align="center">
+  <a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Cecil.md"><img src="assets/char-cecil.png" width="76" alt="谢辞希 · Cecil"></a>
+  <a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Aetheria.md"><img src="assets/char-aetheria.png" width="76" alt="伊诗雅 · Aetheria"></a>
+  <a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Nox.md"><img src="assets/char-nox.png" width="76" alt="罗亘斯 · Nox"></a>
+  <a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Scheien.md"><img src="assets/char-scheien.png" width="76" alt="夏依恩 · Scheien"></a>
+</p>
 
-<a name="下载"></a>
+[谢辞希](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Cecil.md)　·　[伊诗雅](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Aetheria.md)　·　[罗亘斯](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Nox.md)　·　[夏依恩](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/main/Characters/Scheien.md)
 
-## 🎁 下载
+以后打开对话窗，听不到谢辞希那声「阁下」了。伊诗雅大概会说，桌子都擦了三遍，怎么还没写完？罗亘斯会慢半拍地回一句「收到」，夏依恩还在替我们改最后一个标点。
 
-### macOS 版
+谢谢你们陪我们读过那么多页。也谢谢还记得他们的你。
 
-| 平台 | 版本 | 技术栈 | 系统要求 | 安装包 |
-| :--- | :--- | :--- | :--- | :--- |
-| macOS | **4.6.2** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-4.6.2.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.6.2/Lawlearn-4.6.2.dmg) · 76 MB |
-| macOS Alpha | **4.6.2 Alpha** | Swift · SwiftUI | Apple 芯片 · macOS 14 及以上 | [Lawlearn-Alpha-4.6.2.dmg](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.6.2/Lawlearn-Alpha-4.6.2.dmg) · 114 MB |
+从 5.0 起，四位初代角色告别对话窗，由 Eaue 接手。你们熟悉的紫发女孩一直代表 Eaue 对外活动。时间一久，大家都以为她就是 Eaue。画里那位红发男子，才是 Eaue 的造物主。
 
-### 版本怎么选
+<p align="center">
+  <a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art/blob/63554861577793af1f4d5b9f4894c4ba150e66c4/Assets/Illustrations/Eaue与ウラ_书页间的午睡.png"><img src="docs/assets/eaue-ura.png" width="700" alt="Eaue 的造物主翻开书，发现团子猫ウラ睡在书页间"></a><br>
+  <em>《书页间的午睡》 · <a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Art">Lawlearn Art</a></em>
+</p>
 
-- **macOS** 支持离线检索、司法解释关联、法律术语手册、收藏和笔记。联网配置第三方 API 后可使用智能解释和 Casus® 案情分析。
-- **macOS Alpha** 在上述功能之外提供本地模型、法条关联链、历史条文对照、法律制度沙盒和模拟法庭案卷库。两版可以并排安装，各自保存用户数据。
-- **Android / Windows** 已停止更新，安装包见[历史存档](#archive)。
+旧角色的记忆会尽可能转入 Eaue。无法转换的记录保留在旧数据区，可从「设置 → Eaue 记忆」导出。
 
-![法法典 Lawlearn 主界面](assets/screenshot-main.png)
+## 试试 5.0
 
-[查看全部发布版本](../../releases) · [旧版 macOS 安装包 1.2.3](../../releases/tag/macOS-v1.2.3) · [旧版 macOS 安装包 2.6.0](../../releases/tag/macOS-v2.6.0)
+- **直达原文**　按 ⌘K 输入「民法典509」，回车读第五百零九条。按 ⇧⌘C 复制引注，或按 ⌥⌘N 打开独立对照窗口。
+- **整理研究稿**　按 ⇧⌘B 打开专题工作台。把条文归到同一争点下，标出支持、反对或背景，补上批注，导出 Word 或 Markdown。
+- **用语音查法**　使用 Praxis 时按 ⌥⌘E，说「打开宪法第三十三条，然后下一条」。第一次可以先试用示例，无需麦克风。
 
-<a name="install"></a>
+<a id="install"></a>
 
-## 安装
+## 安装与升级
 
-### macOS
+1. 在苹果菜单的「关于本机」中确认芯片和系统版本。升级前请退出旧版，备份重要资料。Praxis 沿用旧版 Alpha 的资料目录。
+2. 打开 DMG，把 `Lawlearn.app` 或 `Lawlearn Praxis.app` 拖入「应用程序」，然后推出磁盘映像。
+3. 从「应用程序」打开，按 F1 查看使用指南。查法和整理专题可离线完成，云端功能需自行配置模型服务。请勿向第三方服务提交涉密材料。
 
-1. 确认使用 Apple 芯片 Mac，系统为 macOS 14 或更新版本。
-2. 打开下载的 DMG，将 `Lawlearn.app` 或 `Lawlearn Alpha.app` 拖入「应用程序」。
-3. 首次打开如提示无法验证开发者，可先用下方的 SHA-256 核对下载文件，再到「系统设置 → 隐私与安全性」选择「仍要打开」。
+两版均采用临时签名，未经 Apple 公证。若 macOS 提示无法验证开发者，请先确认来源并核对校验值。
 
-### Android
+<a id="checksums"></a>
 
-1. 下载 `.apk` 后点击安装，需要在系统设置里允许「安装未知来源应用」。
-2. 使用相同签名的 APK 覆盖升级可保留本地记录。卸载应用会清除本机收藏、笔记和浏览记录。
+## SHA-256 校验
 
-### Windows
-
-打开 EXE 按向导安装。Windows 7 SP1 需先安装 UCRT（KB2999226）。
-
-<a name="archive"></a>
-
-## ❄️ 历史存档
-
-### Android 最终版
-
-> [!WARNING]
-> **Android 端停止更新声明（2026-12-05 CST）**
->
-> 自本声明发布起，Lawlearn 放弃后续 Android 端开发：Android 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。**1.5.2 是最后一个正式版本**，安装包与校验值保留在本仓库的 `Android-v1.5.2` 发布页，源码仓库 `Lawlearn_Android` 已归档为只读。后续的法条更新、功能迭代与问题修复只在 macOS 端提供，Android 端不再保证与后续法条库格式的兼容性。
-
-| 版本 | 下载 | 说明 |
-| :--- | :--- | :--- |
-| 1.5.2 最终版 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB | Android 8.0 及以上，ARM64 |
-
-### Windows 历史存档
-
-> [!WARNING]
-> **Windows 端开发停止声明（2026-11-15 15:02 CST）**
->
-> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1 与 Lite 安装包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 端为准（Android 端已于 2026-12-05 停止更新，见上一节）。
-
-| 版本 | 下载 | 说明 |
-| :--- | :--- | :--- |
-| 2.0.1 完整版 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB | Windows 10 1809（build 17763）及以上，64 位 |
-| 1.5.1 完整版 | [Lawlearn-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe) · 206 MB | Windows 7 SP1 及以上（64 位） |
-| Lite 1.5.1 | [Lawlearn-Lite-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1-Lite/Lawlearn-Lite-Setup-1.5.1.exe) · 136 MB | 同上 |
-
-## 🔔 发布与帮助
-
-<a name="checksums"></a>
-
-### 校验值
-
-下载后可以对比 SHA-256，确认文件没有损坏或被动过。macOS 上执行 `shasum -a 256 文件名`，Windows 上执行 `certutil -hashfile 文件名 SHA256`。
-
-<details>
-<summary>展开查看全部 SHA-256</summary>
+在「终端」中输入 `shasum -a 256`，加一个空格，拖入下载的 DMG 后回车。按文件名核对下表，若不一致请勿安装。
 
 | 文件 | SHA-256 |
-| :--- | :--- |
+| --- | --- |
+| [`Lawlearn-5.0.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v5.0.0/Lawlearn-5.0.0.dmg) | `0c38025eebd3b4805a71cd3ba2b0c5918f9a729cc3d4f9a58c943e6f1aaef8ac` |
+| [`Lawlearn_Praxis-5.0.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-praxis-v5.0.0/Lawlearn_Praxis-5.0.0.dmg) | `5e06bee64dd3c6a0ac541047437b0fd94168ac7c99273401102be5e7a33a3e40` |
+
+<details>
+<summary>历史安装包校验值</summary>
+
+Windows 可运行 `certutil -hashfile 文件名 SHA256`。
+
+| 文件 | SHA-256 |
+| --- | --- |
 | `Lawlearn-4.6.2.dmg` | `f2fd4685b1809c57d0f27b172511024f65e797d461c8e8fdd9a9a6853ec56303` |
 | `Lawlearn-Alpha-4.6.2.dmg` | `68d570a8870ca39db00afa505445edd022ff0a4026b1d904b88e9da30c9fea06` |
 | `Lawlearn-4.6.0.dmg` | `885bfeb9c94b5c4616cfb493549897390c9d0356521e36a85837cac850f003de` |
@@ -142,32 +119,44 @@
 
 </details>
 
-### 版本说明
+<a id="archive"></a>
 
-每个版本的改动记录写在对应 Release 的说明里，点进 [Releases](../../releases) 即可查看。
+## 历史存档
 
-macOS 普通版与 Alpha **4.6.0** 搜索优先显示标题完整命中的条文，三栏阅读常用操作集中到顶部工具栏。Alpha 新增历史版本时间轴和制度推演预设案例。[普通版发布说明](../../releases/tag/macOS-v4.6.0) · [Alpha 发布说明](../../releases/tag/macOS-alpha-v4.6.0)
+[macOS 4.6.2 普通版](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v4.6.2) · [macOS 4.6.2 Alpha](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-alpha-v4.6.2) · [全部发布版本](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases)
 
-Android 1.5.2 与 Windows 2.0.1 已停止更新，历史说明保留在 [Releases](../../releases)。
+### Android 最终版
 
-### 关于源代码
+> [!WARNING]
+> **Android 端停止更新声明（2026-12-05 CST）**
+>
+> 自本声明发布起，Lawlearn 放弃后续 Android 端开发：Android 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。**1.5.2 是最后一个正式版本**，安装包与校验值保留在本仓库的 `Android-v1.5.2` 发布页，源码仓库 `Lawlearn_Android` 已归档为只读。后续的法条更新、功能迭代与问题修复只在 macOS 端提供，Android 端不再保证与后续法条库格式的兼容性。
 
-本仓库提供安装包和用户说明。macOS 与 Android 应用源码由项目维护者在各自仓库维护；Android 源码仓库自 1.5.2 后不再更新。
+| 版本 | 下载 | 说明 |
+| :--- | :--- | :--- |
+| 1.5.2 最终版 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB | Android 8.0 及以上，ARM64 |
 
-安装包包含编译后的程序、法条数据与运行资源。可以自由使用本软件，但不允许反编译、二次打包或剥离版权声明后分发。
+### Windows 历史存档
 
-### 问题反馈
+> [!WARNING]
+> **Windows 端开发停止声明（2026-11-15 15:02 CST）**
+>
+> 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1 与 Lite 安装包仅作为历史存档保留，不再保证后续系统兼容性与维护；后续版本更新以 macOS 端为准（Android 端已于 2026-12-05 停止更新，见上一节）。
 
-在 [Issues](../../issues) 里提交，附上版本号、操作步骤、预期与实际结果；Windows 与 Android 存档版本不再接收反馈。
+| 版本 | 下载 | 说明 |
+| :--- | :--- | :--- |
+| 2.0.1 完整版 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB | Windows 10 1809（build 17763）及以上，64 位 |
+| 1.5.1 完整版 | [Lawlearn-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe) · 206 MB | Windows 7 SP1 及以上（64 位） |
+| Lite 1.5.1 | [Lawlearn-Lite-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1-Lite/Lawlearn-Lite-Setup-1.5.1.exe) · 136 MB | 同上 |
 
-### 数据说明
+安装 Android 版请打开 APK。签名相同的 APK 可覆盖升级，卸载会清除本机资料。Windows 版请运行 EXE，Windows 7 SP1 需先安装 UCRT（KB2999226）。
 
-法条数据来自公开渠道整理，检索与解读结果仅供学习参考，不构成法律意见。涉及真实案件的，请咨询执业律师。
+## 反馈与使用说明
 
----
+请在 [Issues](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/issues) 提供版本号、操作步骤、预期与实际结果。请先移除个人信息、密钥和案卷内容。Windows 与 Android 存档版本已停止维护。
 
-<div align="center">
+本仓库提供安装包和用户说明。安装包内含编译后的程序、法条数据与运行资源。请遵守随附的软件许可和第三方许可，未经授权请勿重新打包或移除版权声明后分发。
+
+法条数据来自公开渠道，检索与解读结果仅供学习参考，不构成法律意见。
 
 [返回下载](#下载)
-
-</div>
