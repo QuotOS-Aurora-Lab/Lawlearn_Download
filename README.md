@@ -25,11 +25,13 @@
 
 ## 下载 Android 版
 
-**[下载 Lawlearn Praxis 5.0.0 APK（720.6 MiB）](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v5.0.0/Lawlearn_Praxis-5.0.0-Android-arm64.apk)**　·　[更新说明](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Android-v5.0.0)　·　[校验值](#checksums)
+**[下载 Lawlearn Praxis 5.0.0（504）APK · 720.6 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v5.0.0/Lawlearn_Praxis-5.0.0-Android-arm64.apk?build=504)**　·　[更新说明](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Android-v5.0.0)　·　[校验值](#checksums)
 
 Android 版已恢复更新。适用于 **Android 8.0 及以上的 ARM64 手机、平板和折叠屏**。安装包内含离线法库和 Eaue 本机模型。启用本机对话需要至少 6 GB 运行内存和约 640 MB 额外存储空间，内存不足仍可离线查法。
 
-下载后打开 APK，按系统提示安装。**从 1.5.2 升级时请先备份重要资料，再直接覆盖安装。** 两版签名一致，请勿先卸载或清除应用数据。
+本次发布已替换原 5.0.0（502）。打开「设置 → 关于」，显示 **5.0.0（504）** 即为新版。
+
+从 1.5.2 或此前的 5.0.0 升级时，请先备份重要资料，再打开 APK 直接覆盖安装。请勿先卸载或清除应用数据。
 
 <a id="ios"></a>
 
@@ -104,7 +106,7 @@ Android 版已恢复更新。适用于 **Android 8.0 及以上的 ARM64 手机�
 | --- | --- |
 | [`Lawlearn-5.0.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v5.0.0/Lawlearn-5.0.0.dmg) | `0c38025eebd3b4805a71cd3ba2b0c5918f9a729cc3d4f9a58c943e6f1aaef8ac` |
 | [`Lawlearn_Praxis-5.0.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-praxis-v5.0.0/Lawlearn_Praxis-5.0.0.dmg) | `5e06bee64dd3c6a0ac541047437b0fd94168ac7c99273401102be5e7a33a3e40` |
-| [`Lawlearn_Praxis-5.0.0-Android-arm64.apk`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v5.0.0/Lawlearn_Praxis-5.0.0-Android-arm64.apk) | `cea71c8ce90c9504c38896e23e37fae8d9a1b4493b800fd99cdfb7edc25283c5` |
+| [`Lawlearn_Praxis-5.0.0-Android-arm64.apk`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v5.0.0/Lawlearn_Praxis-5.0.0-Android-arm64.apk?build=504) | `8d48d2f097e3c95acbcb6c019b8252d8bb1ff80c4a711715bd96555c61bc1475` |
 | [`Lawlearn-Praxis-5.0.0-iOS.ipa`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/iOS-praxis-v5.0.0-preview.1/Lawlearn-Praxis-5.0.0-iOS.ipa) | `3ac38bb764c6eb80dab2f49de66e3489847ca561bf0f029ce4e5ffe0334335fb` |
 
 <details>
