@@ -109,64 +109,46 @@ Android 版已恢复更新。适用于 **Android 8.0 及以上的 ARM64 手机�
 | [`Lawlearn_Praxis-5.0.0-Android-arm64.apk`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v5.0.0/Lawlearn_Praxis-5.0.0-Android-arm64.apk?build=504) | `8d48d2f097e3c95acbcb6c019b8252d8bb1ff80c4a711715bd96555c61bc1475` |
 | [`Lawlearn-Praxis-5.0.0-iOS.ipa`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/iOS-praxis-v5.0.0-preview.1/Lawlearn-Praxis-5.0.0-iOS.ipa) | `3ac38bb764c6eb80dab2f49de66e3489847ca561bf0f029ce4e5ffe0334335fb` |
 
-<details>
-<summary>历史安装包校验值</summary>
-
-| 文件 | SHA-256 |
-| --- | --- |
-| `Lawlearn-4.6.2.dmg` | `f2fd4685b1809c57d0f27b172511024f65e797d461c8e8fdd9a9a6853ec56303` |
-| `Lawlearn-Alpha-4.6.2.dmg` | `68d570a8870ca39db00afa505445edd022ff0a4026b1d904b88e9da30c9fea06` |
-| `Lawlearn-4.6.0.dmg` | `885bfeb9c94b5c4616cfb493549897390c9d0356521e36a85837cac850f003de` |
-| `Lawlearn-Alpha-4.6.0.dmg` | `36b007300decaa6bef167a06dc4531ff0fc299068614a520fcc25779178ceb7b` |
-| `Lawlearn-4.5.6.dmg` | `5cb263e8a93de16bd54257e2015254d36f67de43b7fea8f90037e8df7bb80315` |
-| `Lawlearn-Alpha-4.5.6.dmg` | `55eb07837bd4e942592b3ec3a090a0f72f3e08262459da211585b37d4172983d` |
-| `Lawlearn-4.5.5.dmg` | `9d17d571f11ef89c3379124e7225dee25d0cd2b91ed8609b9c0d2cd1b612e3b2` |
-| `Lawlearn-Alpha-4.5.5.dmg` | `6707b94a686ec70ed53c3f55a6d1e016d30c88d9ecfa21dbe91e661fd23b8323` |
-| `Lawlearn-4.5.4.dmg` | `06950f6c02283c5d298e1c03f04e71b7769c2e70e7db257a753ececb46da8fb1` |
-| `Lawlearn-Alpha-4.5.4.dmg` | `60692afb533c23b9b3310774dfafaa57b8392ceba1a6d87233704476e8967917` |
-| `Lawlearn-4.5.3.dmg` | `82bf2d2a753169e438f031a88f8913673efbaf13263ddc677ebe1d788a63b6e9` |
-| `Lawlearn-Alpha-4.5.3.dmg` | `24e21dc7963f0a1385d481f6b4b079389526e5d45c3299bfb38afc2aba53f063` |
-| `Lawlearn-4.5.1.dmg` | `18d154bf0f99753496fcd71c40703b820aee9123a765c491edbb4f72d87a5b82` |
-| `Lawlearn-4.4.0.dmg` | `eb17c15ad759d92b61af023ac180ada07b836c9c3beeb93ae9de926cc0802a97` |
-| `Lawlearn-Alpha-4.5.0.dmg` | `9954465fd9280ba0ee2eec71fd8cb9312aeffeb9fdbbbdd2c8d9c08523d63cfb` |
-| `Lawlearn-4.1.0.dmg` | `85d2f6a32a1f49e2b4f9bfcbea1cfe0d2f3531f8c0f8c49b994ead787593d0da` |
-| `Lawlearn-4.0.2.dmg` | `0469b57867280637d82668331edf56dd9428c57e23332ec1cd41bedd47fe990d` |
-| `Lawlearn-4.0.1.dmg` | `0febe56546638497720fb06d440eb626acfab98bbb326f3ec1dfd5e8fd0acebd` |
-| `Lawlearn-3.14.0.dmg` | `74d9311f1d8895d0a62ab12cfcebf2668631cad6d87f234cb2fc1e0f3c651238` |
-| `Lawlearn-3.13.1.dmg` | `de33a0562d7acce9100706a9feb45aacaa928fa37326b7e643c078eab145fe99` |
-| `Lawlearn-3.13.0.dmg` | `f69800952895258c6e6c5863829405bf8ced8dc3d68f7b8987e7f613094cd43c` |
-| `Lawlearn-3.12.1.dmg` | `eaa9ffdaa013fda069f8c602ac0f9ea92ac390bfca79d3cbd48a0d4d2901ac73` |
-| `Lawlearn-3.12.0.dmg` | `c6401a7defdeef4fc5ea6b4218648a66a7f9345978c47e24619747f80ce4ae90` |
-| `Lawlearn-3.11.0.dmg` | `87cbd8f0fa1eb609b8b68b153c5705647f6dc781893a4c49872d40deced201f5` |
-| `Lawlearn-3.10.1.dmg` | `d82e5d2ee1824244743ca4e3d4c80cc54a2b1cef7a48d6116e64563440e2fb2d` |
-| `Lawlearn-3.10.0.dmg` | `0e49ff57b36f0e3a264546a54f6c5127d360cecd68f7304b4bc1e4157b4cdd21` |
-| `Lawlearn-3.9.0.dmg` | `1d7e6db3dcc52dc788910ccf130a71de8c319b93809f51c43d935b9136711066` |
-| `Lawlearn-Setup-2.0.1.exe` | `489a31e7cc991f29321d8b39d75c56acaa97f670ec1a9a13c37cb7f9843917d8` |
-| `Lawlearn-Setup-2.0.0.exe` | `b1ad8264758299b4d6c29f6b747ae4aa12bdd2772e178868134f9e63db7131b9` |
-| `Lawlearn-Setup-1.5.1.exe` | `58ef347b9b3805285bbe222b248dff7c6db5ae36b893805a9de88e0bda9507ac` |
-| `Lawlearn-Lite-Setup-1.5.1.exe` | `bc4f5d90029a293fedb745b50dd2ee6f2900d256b93e266bce2f03fc34f6823d` |
-| `Lawlearn-Setup-1.2.6.exe` | `45fe683fd088ac9edd3ba1ed9f8b86d4fc0b8a1ff463265b73f3775124061dbc` |
-| `Lawlearn-Lite-Setup-1.2.6.exe` | `b04001b6ff022024df35ad9843e22d438e37cce7c37543f864340859f1c35a3c` |
-| `Lawlearn_v1.5.2_android.apk` | `41bd602cc9ee8c3f72b1256259c89cf788f5cd7b8957ac1dc566156929797271` |
-| `Lawlearn_v1.5.1_android.apk` | `b0892ba9e98a3df1b1680b8a7893e67d645dfca477423d3dfc25f5b21a678016` |
-| `Lawlearn_v1.5.0_android.apk` | `3190caecc21826c40a060caedde092f81c57f0c2c939571559560ec77b0a8788` |
-| `Lawlearn_v1.3.2_android.apk` | `e2a7993c2ac6c0cf43f8f6f6fd4fc9de9b1b4685228339453243ef7397cc11d0` |
-
-</details>
+旧版安装包的 [SHA-256 校验值](#archive-sums) 见历史存档。
 
 <a id="archive"></a>
 
 ## 历史存档
 
-[macOS 4.6.2 普通版](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v4.6.2) · [macOS 4.6.2 Alpha](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-alpha-v4.6.2) · [全部发布版本](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases)
+这里按平台列出每个旧大版本的最后一个正式版。
 
-### Android 历史版本
+[下载当前版本](#下载)　·　[查看全部发布记录](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases)
 
-[下载当前 Android 版](#android)
+| 平台 | 版本 | 下载安装包 | 说明 |
+| --- | --- | --- | --- |
+| macOS | [4.6.2](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v4.6.2) | [普通版 · 75.6 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v4.6.2/Lawlearn-4.6.2.dmg)　[Alpha · 114.2 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-alpha-v4.6.2/Lawlearn-Alpha-4.6.2.dmg) | Apple 芯片 · macOS 14 或更高版本 |
+| macOS | [3.14.0](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v3.14.0) | [DMG · 31.4 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v3.14.0/Lawlearn-3.14.0.dmg) | macOS 14 或更高版本 |
+| macOS | [2.6.0](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v2.6.0) | [DMG · 18.8 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v2.6.0/Lawlearn-2.6.0.dmg) | 早期版本，可能不兼容新系统 |
+| macOS | [1.2.3](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v1.2.3) | [DMG · 117.7 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v1.2.3/Lawlearn_v1.2.3_macOS.dmg) | 早期版本，可能不兼容新系统 |
+| Android | [1.5.2](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Android-v1.5.2) | [APK · 35.0 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) | Android 8.0 及以上 · ARM64 |
+| Windows | [2.0.1](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v2.0.1) | [完整版 · 91.9 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) | Windows 10 1809（build 17763）及以上，64 位 |
+| Windows | [1.5.1](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v1.5.1) | [完整版 · 205.8 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe)　[Lite · 136.3 MiB](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1-Lite/Lawlearn-Lite-Setup-1.5.1.exe) | Windows 7 SP1 及以上，64 位 |
 
-| 版本 | 下载 | 说明 |
-| :--- | :--- | :--- |
-| 1.5.2 | [Lawlearn_v1.5.2_android.apk](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Android-v1.5.2/Lawlearn_v1.5.2_android.apk) · 35 MB | Android 8.0 及以上，ARM64 |
+<a id="archive-sums"></a>
+
+<details>
+<summary>查看存档安装包的 SHA-256</summary>
+
+| 文件 | SHA-256 |
+| --- | --- |
+| [`Lawlearn-4.6.2.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v4.6.2) | `f2fd4685b1809c57d0f27b172511024f65e797d461c8e8fdd9a9a6853ec56303` |
+| [`Lawlearn-Alpha-4.6.2.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-alpha-v4.6.2) | `68d570a8870ca39db00afa505445edd022ff0a4026b1d904b88e9da30c9fea06` |
+| [`Lawlearn-3.14.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v3.14.0) | `74d9311f1d8895d0a62ab12cfcebf2668631cad6d87f234cb2fc1e0f3c651238` |
+| [`Lawlearn-2.6.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v2.6.0) | `7cdb421c1168c248638c02812b8ca33fcbc30d960d9b1f57e5d98a1189dd3e9d` |
+| [`Lawlearn_v1.2.3_macOS.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v1.2.3) | `c7bd7e0ce284862244bd53d1a32cee36753f0c77510c686de9a673881126597a` |
+| [`Lawlearn_v1.5.2_android.apk`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Android-v1.5.2) | `41bd602cc9ee8c3f72b1256259c89cf788f5cd7b8957ac1dc566156929797271` |
+| [`Lawlearn-Setup-2.0.1.exe`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v2.0.1) | `489a31e7cc991f29321d8b39d75c56acaa97f670ec1a9a13c37cb7f9843917d8` |
+| [`Lawlearn-Setup-1.5.1.exe`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v1.5.1) | `58ef347b9b3805285bbe222b248dff7c6db5ae36b893805a9de88e0bda9507ac` |
+| [`Lawlearn-Lite-Setup-1.5.1.exe`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/Windows-v1.5.1-Lite) | `bc4f5d90029a293fedb745b50dd2ee6f2900d256b93e266bce2f03fc34f6823d` |
+
+</details>
+
+<a id="windows"></a>
 
 ### Windows 历史存档
 
@@ -174,12 +156,6 @@ Android 版已恢复更新。适用于 **Android 8.0 及以上的 ARM64 手机�
 > **Windows 端开发停止声明（2026-11-15 15:02 CST）**
 >
 > 自本声明发布起，Lawlearn 放弃后续 Windows 端开发：Windows 端应用不再进行功能更新、缺陷修复、法条库升级与新安装包发布。现有 Windows 2.0.1、1.5.1 与 Lite 安装包仅作为历史存档保留，不再保证后续系统兼容性与维护。
-
-| 版本 | 下载 | 说明 |
-| :--- | :--- | :--- |
-| 2.0.1 完整版 | [Lawlearn-Setup-2.0.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v2.0.1/Lawlearn-Setup-2.0.1.exe) · 92 MB | Windows 10 1809（build 17763）及以上，64 位 |
-| 1.5.1 完整版 | [Lawlearn-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1/Lawlearn-Setup-1.5.1.exe) · 206 MB | Windows 7 SP1 及以上（64 位） |
-| Lite 1.5.1 | [Lawlearn-Lite-Setup-1.5.1.exe](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/Windows-v1.5.1-Lite/Lawlearn-Lite-Setup-1.5.1.exe) · 136 MB | 同上 |
 
 Windows 版请运行 EXE，Windows 7 SP1 需先安装 UCRT（KB2999226）。
 
