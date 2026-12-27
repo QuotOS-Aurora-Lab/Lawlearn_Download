@@ -7,7 +7,7 @@
 <p align="center">离线查阅中文法律和司法解释，把不同法律的条文按争点整理成研究稿。</p>
 
 <p align="center">
-  <a href="https://quotos-aurora-lab.github.io/Lawlearn_Download/"><strong>前往下载页</strong></a>　·　<a href="#install">安装与升级</a>　·　<a href="#checksums">校验值</a>　·　<a href="#archive">历史存档</a>
+  <a href="https://quotos-aurora-lab.github.io/Lawlearn_Download/"><strong>前往下载页</strong></a>　·　<a href="#ios">iPhone 与 iPad 下载</a>　·　<a href="#install">Mac 安装</a>　·　<a href="#sideload">IPA 侧载教程</a>　·　<a href="#checksums">校验值</a>　·　<a href="#archive">历史存档</a>
 </p>
 
 <a id="下载"></a>
@@ -20,6 +20,16 @@
 | --- | --- | --- |
 | [Lawlearn 普通版](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v5.0.0) | 离线查法、对照阅读、做笔记、复制引注、整理专题 | [普通版 DMG](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v5.0.0/Lawlearn-5.0.0.dmg) · 78.7 MiB |
 | [Lawlearn Praxis 满血版](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-praxis-v5.0.0) | 包含普通版功能，另有本机语音查法、历史条文对照、Eaue 材料追问、本地模型与模拟法庭 | [Praxis DMG](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-praxis-v5.0.0/Lawlearn_Praxis-5.0.0.dmg) · 484.3 MiB |
+
+<a id="ios"></a>
+
+## 下载 iPhone 与 iPad 体验版
+
+**[下载 Lawlearn Praxis 5.0.0 通用 IPA（652.4 MiB）](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/iOS-praxis-v5.0.0-preview.1/Lawlearn-Praxis-5.0.0-iOS.ipa)**　·　[侧载教程](#sideload)　·　[体验版说明](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/iOS-praxis-v5.0.0-preview.1)
+
+适用于 **iOS 17 或 iPadOS 17 及以上**。iPhone 和 iPad 共用同一个未签名安装包。在 Safari 里下载只会保存文件，还需要用电脑和自己的 Apple 账户签名安装。
+
+已内置离线法库和 Eaue 端侧模型。本机生成需要至少 6 GB 运行内存，建议 8 GB。低于 6 GB 仍可离线查法，也可自行配置 API。
 
 ## 再见，老朋友。你好，Eaue。
 
@@ -53,7 +63,7 @@
 
 <a id="install"></a>
 
-## 安装与升级
+## Mac 安装与升级
 
 1. 在苹果菜单的「关于本机」中确认芯片和系统版本。升级前请退出旧版，备份重要资料。Praxis 沿用旧版 Alpha 的资料目录。
 2. 打开 DMG，把 `Lawlearn.app` 或 `Lawlearn Praxis.app` 拖入「应用程序」，然后推出磁盘映像。
@@ -61,21 +71,33 @@
 
 两版均采用临时签名，未经 Apple 公证。若 macOS 提示无法验证开发者，请先确认来源并核对校验值。
 
+<a id="sideload"></a>
+
+## IPA 侧载教程
+
+1. **准备电脑。** 在 Mac 或 Windows 电脑上[下载通用 IPA](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/iOS-praxis-v5.0.0-preview.1/Lawlearn-Praxis-5.0.0-iOS.ipa)，[核对校验值](#checksums)，无需解压。安装 [Sideloadly](https://sideloadly.io/)。Windows 用户还需按官网提示安装 iTunes 和 iCloud。
+2. **连接设备。** 用数据线连接 iPhone 或 iPad，解锁设备。确认是自己的电脑后，按提示轻点「信任」。
+3. **签名安装。** 在 Sideloadly 里选中设备，拖入 IPA，输入自己的 Apple 账户，点击「Start」并按提示完成验证。
+4. **打开 Praxis。** 若提示开发者不受信任，请在「设置 → 通用 → VPN 与设备管理」中核对并信任自己的账户。若系统要求开启[开发者模式](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device)，请前往「设置 → 隐私与安全」，阅读提示后重启并确认。
+
+**如何续签？** 免费个人团队的[签名有效期为 7 天](https://developer.apple.com/help/account/basics/about-your-developer-account/)。到期前用同一账户在 Sideloadly 中刷新签名。建议先备份重要资料，续签时请保留已安装的应用。
+
+体验版尚未完成第三方账户的真机侧载验证。请勿向他人提供密码或验证码。
+
 <a id="checksums"></a>
 
 ## SHA-256 校验
 
-在「终端」中输入 `shasum -a 256`，加一个空格，拖入下载的 DMG 后回车。按文件名核对下表，若不一致请勿安装。
+在 Mac「终端」输入 `shasum -a 256`，加一个空格，拖入 DMG 或 IPA 后回车。Windows 可运行 `certutil -hashfile "文件路径" SHA256`。请在签名前核对 IPA，若校验值不一致，请勿安装。
 
 | 文件 | SHA-256 |
 | --- | --- |
 | [`Lawlearn-5.0.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-v5.0.0/Lawlearn-5.0.0.dmg) | `0c38025eebd3b4805a71cd3ba2b0c5918f9a729cc3d4f9a58c943e6f1aaef8ac` |
 | [`Lawlearn_Praxis-5.0.0.dmg`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/macOS-praxis-v5.0.0/Lawlearn_Praxis-5.0.0.dmg) | `5e06bee64dd3c6a0ac541047437b0fd94168ac7c99273401102be5e7a33a3e40` |
+| [`Lawlearn-Praxis-5.0.0-iOS.ipa`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/iOS-praxis-v5.0.0-preview.1/Lawlearn-Praxis-5.0.0-iOS.ipa) | `3ac38bb764c6eb80dab2f49de66e3489847ca561bf0f029ce4e5ffe0334335fb` |
 
 <details>
 <summary>历史安装包校验值</summary>
-
-Windows 可运行 `certutil -hashfile 文件名 SHA256`。
 
 | 文件 | SHA-256 |
 | --- | --- |
@@ -124,6 +146,8 @@ Windows 可运行 `certutil -hashfile 文件名 SHA256`。
 ## 历史存档
 
 [macOS 4.6.2 普通版](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v4.6.2) · [macOS 4.6.2 Alpha](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-alpha-v4.6.2) · [全部发布版本](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases)
+
+以下声明保留发布时的原文。Praxis 现已另行提供 [iPhone 与 iPad 侧载体验版](#ios)，Android 和 Windows 仍停止更新。
 
 ### Android 最终版
 

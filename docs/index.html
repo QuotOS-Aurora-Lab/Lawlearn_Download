@@ -4,27 +4,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fcf8f0">
-  <title>Lawlearn 5.0.0 下载 · 普通版与 Lawlearn Praxis</title>
-  <meta name="description" content="下载 macOS 版 Lawlearn 5.0.0 与 Lawlearn Praxis 满血版。离线查阅中文法律与司法解释，整理专题和引注。附安装指南、SHA-256 与历史版本。">
+  <title>Lawlearn 5.0.0 下载 · Mac、iPhone 与 iPad</title>
+  <meta name="description" content="下载 Mac 版 Lawlearn 和 Lawlearn Praxis，或在 iPhone、iPad 上试用 Praxis。提供通用 IPA、侧载与续签教程、安装包校验值和历史版本。">
   <meta property="og:title" content="Lawlearn 5.0.0 · 再见，老朋友。你好，Eaue。">
-  <meta property="og:description" content="为 Apple 芯片 Mac 下载普通版或 Lawlearn Praxis 满血版。">
+  <meta property="og:description" content="下载 Mac 版 DMG 或 Lawlearn Praxis 的 iPhone、iPad 通用 IPA，查看侧载与续签教程。">
   <meta property="og:image" content="https://quotos-aurora-lab.github.io/Lawlearn_Download/assets/eaue-ura.png">
   <link rel="canonical" href="https://quotos-aurora-lab.github.io/Lawlearn_Download/">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="styles.css?v=5.0.0">
+  <link rel="stylesheet" href="styles.css?v=5.0.0-ipa1">
 </head>
 <body id="top">
 <a class="skip" href="#downloads">跳至下载</a>
 <header class="wrap">
   <a class="brand" href="#top"><img src="assets/icon.png" width="42" height="42" alt="">Lawlearn</a>
-  <nav aria-label="页面导航"><a href="#downloads">下载</a><a href="#farewell">给老朋友</a><a href="#guide">安装</a><a href="#checksums">校验值</a><a href="#archive">历史存档</a></nav>
+  <nav aria-label="页面导航"><a href="#downloads">下载</a><a href="#farewell">给老朋友</a><a href="#guide">Mac 安装</a><a href="#sideload">IPA 侧载</a><a href="#checksums">校验值</a><a href="#archive">历史存档</a></nav>
 </header>
 <main>
   <section id="downloads" class="cover wrap" aria-labelledby="title">
     <div>
       <h1 id="title">Lawlearn <em>5.0.0</em></h1>
       <p class="intro">从查阅法条到写出研究稿。</p>
-      <p class="requirements">适用于 Apple 芯片 Mac，需 macOS 14 或更高版本。</p>
+      <p class="requirements">Mac 版需要 Apple 芯片和 macOS 14 或更高版本。</p>
       <div class="editions">
         <div class="edition">
           <div><h2>普通版</h2><p>离线查法、对照阅读、做笔记，按争点整理并导出研究稿。</p></div>
@@ -40,8 +40,15 @@
             <small>484.3 MiB</small>
           </a>
         </div>
+        <div class="edition" id="ios">
+          <div><h2>Praxis 移动体验版</h2><p>iPhone 与 iPad 通用，支持 iOS&nbsp;17、iPadOS&nbsp;17 及以上。需用电脑签名安装。<a href="#sideload">侧载教程</a></p></div>
+          <a class="action" href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/iOS-praxis-v5.0.0-preview.1/Lawlearn-Praxis-5.0.0-iOS.ipa" aria-label="下载 Lawlearn Praxis 的 iPhone 与 iPad 通用 IPA，652.4 MiB，未签名">
+            <strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 IPA</strong>
+            <small>652.4 MiB</small>
+          </a>
+        </div>
       </div>
-      <div class="notes"><a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v5.0.0">普通版更新说明</a><a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-praxis-v5.0.0">Praxis 更新说明</a></div>
+      <div class="notes"><a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-v5.0.0">普通版更新说明</a><a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/macOS-praxis-v5.0.0">Praxis 更新说明</a><a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/tag/iOS-praxis-v5.0.0-preview.1">移动版说明</a></div>
     </div>
     <figure>
       <img src="assets/eaue-ura.png" alt="窗边，Eaue 的造物主翻开书，发现团子猫ウラ睡在书页间。" width="1536" height="1024" fetchpriority="high">
@@ -71,7 +78,7 @@
     </div>
   </section>
   <section id="guide" class="wrap chapter" aria-labelledby="guide-title">
-    <div><h2 id="guide-title">安装与升级</h2><p><a href="#checksums">核对安装包</a></p></div>
+    <div><h2 id="guide-title">Mac 安装与升级</h2><p><a href="#checksums">核对安装包</a></p></div>
     <div>
       <ol>
         <li>在苹果菜单的「关于本机」里确认芯片和系统版本。升级前，请退出旧版并备份重要资料。</li>
@@ -82,17 +89,34 @@
       <p class="hint">两版均采用临时签名，未经 Apple 公证。若 macOS 提示无法验证开发者，请先确认来源并核对下方校验值。</p>
     </div>
   </section>
+  <section id="sideload" class="wrap chapter" aria-labelledby="sideload-title">
+    <div>
+      <h2 id="sideload-title">IPA 侧载教程</h2>
+      <p><a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download/releases/download/iOS-praxis-v5.0.0-preview.1/Lawlearn-Praxis-5.0.0-iOS.ipa">下载通用 IPA</a>　·　<a href="#checksums">核对校验值</a></p>
+      <p class="hint">iPhone 和 iPad 共用同一个未签名安装包。在 Safari 里下载只会保存文件，还需要用自己的 Apple 账户签名。</p>
+    </div>
+    <div>
+      <ol>
+        <li><strong>准备电脑。</strong>在 Mac 或 Windows 电脑上下载 IPA，核对校验值，无需解压。安装 <a href="https://sideloadly.io/">Sideloadly</a>。Windows 用户还需按官网提示安装 iTunes 和 iCloud。</li>
+        <li><strong>连接设备。</strong>用数据线连接 iPhone 或 iPad，解锁设备。确认是自己的电脑后，按提示轻点「信任」。</li>
+        <li><strong>签名安装。</strong>在 Sideloadly 里选中设备，拖入 IPA，输入自己的 Apple 账户，点击「Start」并按提示完成验证。</li>
+        <li><strong>打开 Praxis。</strong>若提示开发者不受信任，请在「设置 → 通用 → VPN 与设备管理」中核对并信任自己的账户。若系统要求开启<a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device">开发者模式</a>，请前往「设置 → 隐私与安全」，阅读提示后重启并确认。</li>
+      </ol>
+      <p class="hint"><strong>如何续签？</strong>免费个人团队的<a href="https://developer.apple.com/help/account/basics/about-your-developer-account/">签名有效期为 7 天</a>。到期前用同一账户在 Sideloadly 中刷新签名。建议先备份重要资料，续签时请保留已安装的应用。</p>
+      <p class="hint">体验版尚未完成第三方账户的真机侧载验证。请勿向他人提供密码或验证码。</p>
+    </div>
+  </section>
   <section id="checksums" class="wrap chapter" aria-labelledby="checksums-title">
     <h2 id="checksums-title">SHA-256 校验</h2>
     <div>
-      <p>在「终端」输入 <code>shasum -a 256</code>，加一个空格，把 DMG 拖进窗口并回车。对照文件名核对下方的 64 位校验值。若不一致，请勿安装。</p>
+      <p>在 Mac「终端」输入 <code>shasum -a 256</code>，加一个空格，拖入 DMG 或 IPA 后回车。Windows 可运行 <code>certutil -hashfile "文件路径" SHA256</code>。请在签名前核对 IPA，若校验值不一致，请勿安装。</p>
       <dl>
         <div><dt>Lawlearn-5.0.0.dmg</dt><dd><code>0c38025eebd3b4805a71cd3ba2b0c5918f9a729cc3d4f9a58c943e6f1aaef8ac</code></dd></div>
         <div><dt>Lawlearn_Praxis-5.0.0.dmg</dt><dd><code>5e06bee64dd3c6a0ac541047437b0fd94168ac7c99273401102be5e7a33a3e40</code></dd></div>
+        <div><dt>Lawlearn-Praxis-5.0.0-iOS.ipa</dt><dd><code>3ac38bb764c6eb80dab2f49de66e3489847ca561bf0f029ce4e5ffe0334335fb</code></dd></div>
       </dl>
       <details>
         <summary>查看历史版本的 SHA-256</summary>
-        <p class="hint">Windows 可运行 <code>certutil -hashfile 文件名 SHA256</code>。</p>
         <dl>
           <div><dt>Lawlearn-4.6.2.dmg</dt><dd><code>f2fd4685b1809c57d0f27b172511024f65e797d461c8e8fdd9a9a6853ec56303</code></dd></div>
         <div><dt>Lawlearn-Alpha-4.6.2.dmg</dt><dd><code>68d570a8870ca39db00afa505445edd022ff0a4026b1d904b88e9da30c9fea06</code></dd></div>
